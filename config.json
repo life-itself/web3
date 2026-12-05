@@ -135,6 +135,10 @@
             "href": "/about"
           },
           {
+            "name": "Question map",
+            "href": "/about#question-tree"
+          },
+          {
             "name": "Library",
             "href": "/library"
           },
