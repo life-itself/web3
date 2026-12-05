@@ -20,3 +20,7 @@ Work on `main` and push when done; routine content changes need no branch or PR.
 ## Project tracking
 
 The migration to Flowershow is the ops project `2633-web3-site-migration` (epic `ops-00o` in the `life-itself/ops` repo's Beads).
+
+## Beads
+
+Use Beads (`bd`) for issue tracking. Run `bd dolt pull` and `bd ready` at the start of a session. `git push` also pushes Beads through the pre-push hook; `bd dolt push` is the manual fallback. Run `bd dolt pull` after `git pull`.
