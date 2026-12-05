@@ -257,6 +257,8 @@ svg a.tr-link:hover text, svg a.tr-link:hover tspan { fill: var(--color-accent);
 svg a.tr-link text { fill: var(--color-foreground); }
 
 /* Changelog: wider block, narrow date column, heading over the dates */
+/* The theme caps .layout-inner at 45rem; open it up on changelog pages */
+.layout-inner:has(.changelog), .layout-inner:has(.changelog-single) { max-width: 66rem; }
 .changelog { --changelog-columns: 7rem minmax(0, 1fr); --changelog-gap: 2rem; max-width: 60rem !important; }
 .changelog-header > div { grid-column: 1 / -1 !important; }
 .changelog-header { margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--color-foreground); }
