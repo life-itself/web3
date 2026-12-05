@@ -255,3 +255,13 @@ svg a.tr-link:hover text, svg a.tr-link:hover tspan { fill: var(--color-accent);
 
 /* Claims map leaves in ink, not grey */
 svg a.tr-link text { fill: var(--color-foreground); }
+
+/* Changelog: wider block, narrow date column, heading over the dates */
+.changelog { --changelog-columns: 7rem minmax(0, 1fr); --changelog-gap: 2rem; max-width: 60rem !important; }
+.changelog-header > div { grid-column: 1 / -1 !important; }
+.changelog-header { margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--color-foreground); }
+.changelog-entry-date { font-family: var(--mks-mono); font-size: 12.5px; font-weight: 400; color: var(--mks-muted); white-space: nowrap; }
+.changelog-entry-body { max-width: none; }
+.changelog-entry-body > p, .changelog-entry-body > ul, .changelog-entry-body > ol { max-width: 44rem; }
+.changelog-entry-body img { border: 1px solid var(--mks-rule); }
+.changelog-single, .changelog-entry-nav { max-width: 52rem !important; }
