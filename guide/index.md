@@ -41,7 +41,6 @@ The guide is split into 3 sections:
 
 * **FAQs** are brief responses to some common questions asked about crypto and web3. They form a useful starting point for further research, such as reading their references in our [library.](https://web3.lifeitself.org/library)
 
-#
 # Foundational concepts
 
 Before getting started, it's worth ensuring you're familiar with these basic concepts, as they will underpin a lot of the analysis below.
@@ -54,7 +53,6 @@ Before getting started, it's worth ensuring you're familiar with these basic con
 * [Cryptoasset ](/concepts/cryptoasset)
 * [Mining ](/concepts/mining)
 * [Decentralization](/concepts/decentralization)
-#
 # Full analyses
 These provide detailed and fully referenced analyses of some of the boldest claims being made about web3 and crypto. They are capable of acting as authoritative sources in debates about these claims.
 
@@ -211,7 +209,6 @@ The main reason we are giving our evaluation “medium/high” confidence rather
 
 See here for our full analysis of the claim: [Web3 provides better mechanisms for financializing non-financial value](/claims/can-financialize)
 
-#
 # Deep dive notes
 
 These notes are attached to deep dive conversations covering certain claims or sets of claims. They do rigorously analyze the positions they explore, however these analyses are in note form and are thus rougher and less comprehensive than the ones above. For an example of what a complete evaluation looks like, see our [analysis of web3 and the public goods problem](/claims/can-solve-public-goods-problem.md).
@@ -260,7 +257,6 @@ There is currently debate about how crypto investments fall under the existing s
 ### Full deep dive
 The full deep dive episode and accompanying notes can be found at: [We Shouldn't Regulate Cryptos as Securities](/notes/are-crypto-tokens-securities.md)
 
-#
 # FAQs
 
 Shorter responses to common questions about web3 and crypto. While we’re confident in our views these fall short of full analyses, and we encourage you to use them as starting points for further independent research to draw conclusions. The references for each stub are a good place to begin, as is our [curated web3 library](https://web3.lifeitself.org/library) more broadly.

@@ -2,7 +2,7 @@
 title: Collective Action Problems & Climate Change
 created: 2022-04-13
 date: 2022-03-01
-description: 'In this episode we use the example of KlimaDAO to explore the interaction between climate change and the public goods problem.'
+description: "Can crypto help tackle climate change? Using KlimaDAO as a case study, this episode looks at collective action, the public goods problem and web3's claims."
 image: /img/Collective Action Climate.jpg
 youtube: https://www.youtube.com/watch?v=SLXtnCL6IxE
 podcast: https://anchor.fm/life-itself/episodes/Collective-Action-Problems--Climate-Change-e1h4o6e/a-a7gpq18
@@ -172,6 +172,13 @@ In Summary:
 ## Conclusion
 
 The underlying aspirations of KlimaDAO are laudable and the thought process behind the mechanism appears to be in good faith. However, this $35 million DAO that indirectly buys carbon offsets at a huge premium, seems to be at best a distraction and at worst a mechanism by which we escalate the very conditions that give rise to the political and economic conditions that brought about this climate crisis in the first place.
+
+## Where next
+
+- [Can crypto help solve the public goods problem?](/guide#claim-crypto-can-help-solve-the-public-goods-problem): our full analysis (the big picture)
+- [Web3 can help solve the public goods problem](/claims/can-solve-public-goods-problem): the full claim page
+- [KlimaDAO & Life Itself in Conversation: Part One](/notes/in-conversation-with-klimadao-part-one): the follow-up with KlimaDAO themselves
+- [Crypto is harmful to the environment](/claims/is-environmental-footprint): crypto's own climate footprint
 
 ## References
 

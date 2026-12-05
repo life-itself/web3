@@ -1,7 +1,18 @@
+---
+title: Ponzinomics
+description: "Ponzinomics: crypto schemes that, like a Ponzi scheme, enrich insiders with newcomers' money while jargon hides the payout structure. What the term means."
+---
 # Ponzinomics
 A portmanteau of [Ponzi scheme](ponzi-scheme.md) and economics. A term commonly used to describe [crypto asset](cryptoasset.md) investment schemes which are [is-negative-sum](../claims/is-negative-sum.md) investments which exist to enrich a pool of insiders, much like a Ponzi scheme, and yet rely on [techno-obscurantism](techno-obscurantism.md) or crackpot economics to obfuscate or distract from the internal payout structure of the scheme.
 
 See also [DeFi](defi.md), [pyramid scheme](pyramid-scheme.md), [Ponzi scheme](ponzi-scheme.md), [predatory inclusion](predatory-inclusion.md),  and [multilevel marketing scheme](mlm.md).
+
+## Where next
+
+- [Is investing in crypto assets a negative-sum game?](/claims/is-negative-sum): why most participants lose
+- [Are crypto assets predatory investments?](/claims/is-predatory): who ends up bearing the losses
+- [Greater fool theory](/concepts/greater-fool-theory): the logic of buying in the hope someone pays more later
+- [Crypto as an unfettered market](/guide#claim-the-crypto-space-is-just-an-unfettered-market-and-theres-nothing-wrong-with-that): our deep dive on whether unregulated crypto markets are a good thing (the big picture)
 
 ## References
 1. Krugman, Paul. 2018. ‘Bitcoin Is Basically a Ponzi Scheme’. The Seattle Times 30. https://www.seattletimes.com/opinion/bitcoin-is-basically-a-ponzi-scheme/.

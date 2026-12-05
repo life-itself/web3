@@ -1,3 +1,7 @@
+---
+title: Productive Asset
+description: "A productive asset, such as a stock, bond or property, generates income cashflows. What that means, and why crypto tokens count as non-productive assets."
+---
 # Productive Asset
 Productive assets are [assets](assets.md) which have [income-cashflows](income-cashflows.md) attached to them. Examples include stocks, real estate, and bonds.
 
@@ -6,6 +10,13 @@ Productive assets are [assets](assets.md) which have [income-cashflows](income-c
 [Art](art.md) is a non-productive asset.
 
 [Crypto tokens](cryptoasset.md) are non-productive assets.
+
+## Where next
+
+- [What type of assets are crypto tokens?](/claims/is-type-of-asset): where crypto tokens fit among asset classes
+- [Do crypto assets have a verifiable valuation model?](/claims/is-valuation-model): why the lack of cashflows matters for pricing
+- [Income cashflows](/concepts/income-cashflows): what makes an asset productive
+- [Guide to Crypto and Web3](/guide): our verdicts on the main claims for crypto (the big picture)
 
 ## References
 1. Grinold, Richard C., and Ronald N. Kahn. Active portfolio management: Quantitative theory and applications. Probus, 1995.

@@ -1,3 +1,7 @@
+---
+title: Automated Market Maker
+description: "An automated market maker (AMM) is an algorithm that prices trades from a liquidity pool. How AMMs like Uniswap work in crypto and DeFi, and their limits."
+---
 # Automated Market Maker
 Automated Market Maker or (AMM) is an algorithmic platform for trading.
 
@@ -44,6 +48,13 @@ Uniswap is iterating to favor "professional players":
 > In some sense, Uniswap v3 is a rudimentary way of creating an on-chain order book on Ethereum, where market makers can decide to provide liquidity in the price ranges they set. It’s worth noting that this change favors professional market makers over retail participants. The beauty of AMMs is that anyone can provide liquidity and put their funds to work.
 > 
 > However, with this additional layer of complexity, “lazy” LPs are going to earn much less in trading fees than professional players who can constantly keep optimizing their strategy.
+
+## Where next
+
+- [Liquidity pool](/concepts/liquidity-pool): the reserves an AMM trades against
+- [DeFi: Shadow Banking 2.0?](/notes/defi-shadow-banking-2-0): a summary of Hilary Allen's paper on the risks of DeFi
+- [Is web3 a means to rebuild the global financial system?](/claims/is-new-financial-system): the wider claim made for DeFi
+- [Crypto as the next step in fintech](/guide#claim-crypto-is-just-the-latest-evolution-of-fintech-and-is-leading-us-towards-a-better-financial-system): our deep dive on whether this leads to a better financial system (the big picture)
 
 ## References
 1. Allen, Hilary J. 2022. ‘DeFi: Shadow Banking 2.0?’ William & Mary Law Review, Forthcoming.

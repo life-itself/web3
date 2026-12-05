@@ -1,109 +1,86 @@
 ---
 title: Making Sense of Crypto and Web3
-description: Introductions to key concepts and ideas in crypto and web3. Plus in-depth evaluation of its potential impact.
+description: "Life Itself's 2022 guide to crypto and web3: the big claims made for it, our verdicts on each, and plain introductions to 180 key concepts."
 image: /img/home-page-screenshot-social-preview.png
 layout: plain
 showToc: false
 ---
 
-<section class="not-prose max-w-6xl mx-auto px-4 pt-10 pb-12 grid gap-10 lg:grid-cols-2 items-center">
-  <div>
-    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">
-      <span class="block">Making Sense of</span>
-      <span class="block text-yellow-500">Crypto &amp; Web3</span>
-    </h1>
-    <p class="mt-5 text-lg sm:text-xl opacity-80">Crypto &amp; Web3 are a huge phenomenon but can be hard to make sense of. We help with introductions to key concepts and in-depth evaluations of the claims for its social and economic impact.</p>
-    <div class="mt-8 flex flex-wrap gap-3">
-      <a href="/guide" class="inline-block py-2.5 px-6 rounded-md shadow bg-yellow-500 font-bold text-slate-900 hover:bg-yellow-400 no-underline">Read our guide</a>
-      <a href="https://lifeitself.org" class="inline-block py-2.5 px-6 rounded-md border border-yellow-500 font-bold hover:bg-yellow-500/10 no-underline">Get updates</a>
-    </div>
-    <p class="mt-8 text-sm uppercase tracking-wide font-semibold">A project of <a href="https://lifeitself.org/" class="no-underline"><img src="/img/life-itself-logo.svg" alt="" class="inline h-6 mx-1 align-middle" />Life Itself</a> &amp; collaborators</p>
+<section class="not-prose max-w-5xl mx-auto px-4 pt-12 pb-10">
+  <p class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">Making Sense of <span class="text-amber-600 dark:text-yellow-400">Crypto &amp; Web3</span></p>
+  <p class="mt-5 max-w-3xl text-lg sm:text-xl opacity-80">Big claims are made for crypto and web3. We steel-manned the biggest ones with experts from both sides, then evaluated them. Here is what we found, plus plain introductions to the ideas behind them.</p>
+  <div class="mt-8 flex flex-wrap gap-3">
+    <a href="/guide" data-umami-event="home-cta-guide" class="inline-block py-2.5 px-6 rounded-md bg-amber-500 font-bold text-slate-900 hover:bg-amber-400 no-underline">Read the guide</a>
+    <a href="/claims" data-umami-event="home-cta-claims" class="inline-block py-2.5 px-6 rounded-md border-2 border-amber-500 font-bold hover:bg-amber-500/10 no-underline">See the claims</a>
   </div>
-  <img src="/img/undraw_digital_currency_qpak.svg" alt="" class="w-full max-w-lg mx-auto" />
+  <p class="mt-6 text-sm opacity-70">A 2022 sensemaking project by <a href="https://lifeitself.org/" class="underline">Life Itself</a> and collaborators, kept online as a reference.</p>
 </section>
 
-<div class="max-w-6xl mx-auto px-4 prose dark:prose-invert">
+<!--TREE-->
 
-## Latest releases
+<section class="not-prose max-w-5xl mx-auto px-4 py-10">
+  <h2 class="text-2xl sm:text-3xl font-extrabold">What we found</h2>
+  <p class="mt-2 opacity-80">Our verdicts on five of the boldest claims, each backed by a full, referenced analysis.</p>
+  <div class="mt-6 overflow-x-auto">
+    <table class="w-full text-left">
+      <thead><tr class="text-sm uppercase tracking-wide opacity-60"><th class="pb-2 pr-4 font-semibold">Claim</th><th class="pb-2 pr-4 font-semibold">Verdict</th><th class="pb-2 font-semibold">Confidence</th></tr></thead>
+      <tbody>
+      <tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-3 pr-4"><a href="/guide#claim-bitcoin-will-and-should-become-the-new-gold-standard" data-umami-event="home-verdict" class="no-underline hover:underline font-medium">Bitcoin will (and should) become the new gold standard</a></td><td class="py-3 pr-4 whitespace-nowrap font-semibold text-red-700 dark:text-red-400">False</td><td class="py-3 whitespace-nowrap opacity-70">High</td></tr>
+      <tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-3 pr-4"><a href="/guide#claim-crypto-will-provide-better-payment-and-remittance-services" data-umami-event="home-verdict" class="no-underline hover:underline font-medium">Crypto will provide better payment and remittance services</a></td><td class="py-3 pr-4 whitespace-nowrap font-semibold text-red-700 dark:text-red-400">Largely false</td><td class="py-3 whitespace-nowrap opacity-70">High</td></tr>
+      <tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-3 pr-4"><a href="/guide#claim-crypto-can-help-solve-the-public-goods-problem" data-umami-event="home-verdict" class="no-underline hover:underline font-medium">Crypto can help solve the public goods problem</a></td><td class="py-3 pr-4 whitespace-nowrap font-semibold text-red-700 dark:text-red-400">False</td><td class="py-3 whitespace-nowrap opacity-70">High</td></tr>
+      <tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-3 pr-4"><a href="/guide#claim-web3-can-help-revolutionize-cooperation" data-umami-event="home-verdict" class="no-underline hover:underline font-medium">Web3 can help revolutionize cooperation</a></td><td class="py-3 pr-4 whitespace-nowrap font-semibold text-red-700 dark:text-red-400">Largely false</td><td class="py-3 whitespace-nowrap opacity-70">Medium-high</td></tr>
+      <tr class="border-t border-slate-200 dark:border-slate-700"><td class="py-3 pr-4"><a href="/guide#claim-crypto-can-provide-better-means-of-financializing-non-financial-value" data-umami-event="home-verdict" class="no-underline hover:underline font-medium">Crypto can provide better means of financializing non-financial value</a></td><td class="py-3 pr-4 whitespace-nowrap font-semibold text-red-700 dark:text-red-400">Largely false</td><td class="py-3 whitespace-nowrap opacity-70">Medium-high</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="mt-4"><a href="/guide#deep-dive-notes" class="underline">Five more claims explored in deep dives</a> · <a href="/claims" class="underline">All claims</a></p>
+</section>
 
-Our latest articles and explorations.
+<section class="not-prose max-w-5xl mx-auto px-4 py-10">
+  <h2 class="text-2xl sm:text-3xl font-extrabold">Start with a concept</h2>
+  <p class="mt-2 opacity-80">Short, plain introductions to the ideas you meet in crypto debates.</p>
+  <div class="mt-6 flex flex-wrap gap-2">
+    <a href="/concepts/web3" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Web3</a>
+    <a href="/concepts/blockchain" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Blockchain</a>
+    <a href="/concepts/bitcoin" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Bitcoin</a>
+    <a href="/concepts/ethereum" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Ethereum</a>
+    <a href="/concepts/nft" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">NFT</a>
+    <a href="/concepts/dao" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">DAO</a>
+    <a href="/concepts/defi" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">DeFi</a>
+    <a href="/concepts/stablecoin" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Stablecoin</a>
+    <a href="/concepts/cryptoasset" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Cryptoasset</a>
+    <a href="/concepts/mining" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Mining</a>
+    <a href="/concepts/decentralization" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Decentralization</a>
+    <a href="/concepts/technolibertarianism" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Technolibertarianism</a>
+    <a href="/concepts/ponzinomics" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Ponzinomics</a>
+    <a href="/concepts/mlm" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">MLM</a>
+    <a href="/concepts/artificial-scarcity" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Artificial scarcity</a>
+    <a href="/concepts/zero-sum-game" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Zero-sum game</a>
+    <a href="/concepts/public-goods-problem" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">Public goods problem</a>
+    <a href="/concepts/amm" data-umami-event="home-concept" class="px-3 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-sm no-underline hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-slate-800">AMM</a>
+  </div>
+  <p class="mt-4"><a href="/concepts" class="underline">All 180 concepts, A–Z</a></p>
+</section>
+
+<div class="max-w-5xl mx-auto px-4 py-6 prose dark:prose-invert max-w-none">
+
+## Dialogues and essays
+
+Conversations with technologists, economists and critics, and the essays that came out of them.
 
 ```list
 from: notes
 where:
   featured: true
 view: grid
+limit: 6
 ```
 
-[See all releases →](/notes)
+[All dialogues and notes →](/notes)
 
 </div>
 
-<section class="not-prose max-w-6xl mx-auto px-4 py-12 grid gap-12 md:grid-cols-3">
-  <div>
-    <img src="/img/undraw_mind_map_re_nlb6_qh0jel.svg" alt="" class="h-40 mx-auto" />
-    <h2 class="mt-6 text-2xl font-extrabold">A Guide to Crypto and Web3</h2>
-    <p class="mt-3 opacity-80">Blockchain, tokens, NFTs, DAOs - what does it all mean? Our guide provides an accessible overview of the key concepts in Crypto and Web3.</p>
-    <a href="/guide" class="mt-4 inline-block px-4 py-2 rounded-md bg-yellow-500 text-slate-900 font-medium hover:bg-yellow-400 no-underline">Discover</a>
-  </div>
-  <div>
-    <img src="/img/undraw_bibliophile_re_xarc_ssxnqe.svg" alt="" class="h-40 mx-auto" />
-    <h2 class="mt-6 text-2xl font-extrabold">Library</h2>
-    <p class="mt-3 opacity-80">A comprehensive library of articles, papers, books and other materials related to the space and the surrounding discourse: deeper background on specific topics and everything you need to engage with, and evaluate, Web3 and the claims being made about it.</p>
-    <a href="/library" class="mt-4 inline-block px-4 py-2 rounded-md bg-yellow-500 text-slate-900 font-medium hover:bg-yellow-400 no-underline">Explore</a>
-  </div>
-  <div>
-    <img src="/img/undraw_instant_analysis_re_mid5_i8r1hp.svg" alt="" class="h-40 mx-auto" />
-    <h2 class="mt-6 text-2xl font-extrabold">Claims for Crypto and Web3</h2>
-    <p class="mt-3 opacity-80">Crypto and Web3 are associated with many bold claims, from classic technology boosterism of better and faster to the radical transformation of our societies. But huge controversy surrounds these claims, and there’s a lack of agreement on even basic points and definitions.</p>
-    <a href="/claims" class="mt-4 inline-block px-4 py-2 rounded-md bg-yellow-500 text-slate-900 font-medium hover:bg-yellow-400 no-underline">Learn more</a>
-  </div>
-</section>
-
-<section class="not-prose max-w-6xl mx-auto px-4 py-12">
-  <h2 class="text-3xl font-extrabold text-center">Why this project</h2>
-  <p class="mt-3 text-center text-lg opacity-80">What is the motivation and purpose of this project?</p>
-  <div class="mt-10 grid gap-12 md:grid-cols-3">
-    <div>
-      <img src="/img/undraw_nakamoto_-2-iv6_arq2lb.svg" alt="" class="h-40 mx-auto" />
-      <h3 class="mt-6 text-xl font-extrabold">Situation: controversial and complex</h3>
-      <p class="mt-3 opacity-80">Web3 &amp; crypto has become a massive phenomenon. Big claims are made for its impact extending to the transformation of our economy and society. It is also exceptionally controversial and polarizing with significant disagreement. Finally, it’s not an easy topic to make sense of.</p>
-    </div>
-    <div>
-      <img src="/img/undraw_connected_world_wuay_amttde.svg" alt="" class="h-40 mx-auto" />
-      <h3 class="mt-6 text-xl font-extrabold">The problem: the stakes are high, but we’re struggling</h3>
-      <p class="mt-3 opacity-80">The phenomenon has global implications and touches on multiple complex areas. We require good, collective sensemaking, or else risk polarization. As a “runaway problem”, the investment of attention and money has grown exponentially. Should Web3 fail to deliver on its promises, the waste would be massive. In addition, with such fast-growing phenomena, things happen before we can notice, far less prevent them (eg climate change).</p>
-    </div>
-    <div>
-      <img src="/img/undraw_team_collaboration_re_ow29_s8gvrf.svg" alt="" class="h-40 mx-auto" />
-      <h3 class="mt-6 text-xl font-extrabold">We need better sensemaking</h3>
-      <p class="mt-3 opacity-80">We need to make good choices, in a constructive, intersectional and de-polarizing way. Do we advance Web3 or curb it? How should we allocate our resources? Good sensemaking begins by clarifying and agreeing on what questions to ask and the process of answering them.</p>
-    </div>
-  </div>
-  <p class="mt-8 text-center"><a href="/about" class="inline-block px-4 py-2 rounded-md bg-yellow-500 text-slate-900 font-medium hover:bg-yellow-400 no-underline">Read more about the project</a></p>
-</section>
-
-<section class="not-prose max-w-6xl mx-auto px-4 py-12 grid gap-12 md:grid-cols-2">
-  <div>
-    <h2 class="text-2xl font-extrabold">Get involved</h2>
-    <p class="mt-3 opacity-80">This is a collective effort and we’re keen to involve collaborators and contributors. Here's how you can get involved:</p>
-    <ul class="mt-3 list-disc list-inside opacity-80">
-      <li>Contribute to the <a href="/library" class="underline">library</a></li>
-      <li>Write up key concepts</li>
-      <li>Proof edit articles and transcribe dialogs</li>
-      <li>Share the work with others</li>
-    </ul>
-    <a href="/contribute" class="mt-4 inline-block px-4 py-2 rounded-md bg-yellow-500 text-slate-900 font-medium hover:bg-yellow-400 no-underline">Get involved</a>
-  </div>
-  <div>
-    <h2 class="text-2xl font-extrabold">Give us feedback</h2>
-    <p class="mt-3 opacity-80">We’d love to have feedback through our forum:</p>
-    <ul class="mt-3 list-disc list-inside opacity-80">
-      <li>Are there particular topics or areas we should cover?</li>
-      <li>Do you disagree with any of our assessments?</li>
-      <li>Have we missed or misunderstood something?</li>
-      <li>Do you have feedback on how we structure or present the thinking?</li>
-    </ul>
-    <a href="https://github.com/life-itself/web3/discussions" class="mt-4 inline-block px-4 py-2 rounded-md bg-yellow-500 text-slate-900 font-medium hover:bg-yellow-400 no-underline">Our forum</a>
-  </div>
+<section class="not-prose max-w-5xl mx-auto px-4 py-10 border-t border-slate-200 dark:border-slate-700">
+  <h2 class="text-xl font-extrabold">About this project</h2>
+  <p class="mt-2 max-w-3xl opacity-80">In 2022 Life Itself ran a collaborative inquiry to make sense of crypto and web3, focused on the economics and politics rather than the technology. We asked what the movement hopes for, whether web3 can deliver it, and what else could. <a href="/about" class="underline">More about the project</a> · <a href="/guide/method" class="underline">Our method</a> · <a href="/library" class="underline">Library</a></p>
 </section>

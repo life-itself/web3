@@ -1,3 +1,7 @@
+---
+title: Line Go Up by Dan Olson (21 Jan 2022)
+description: "Notes and excerpts from Dan Olson's 2022 documentary Line Goes Up, a critical look at NFTs, DAOs and crypto culture, with chapter timestamps."
+---
 # Line Go Up by Dan Olson (21 Jan 2022)
 
 2h documentary giving a detailed, critical exposition of blockchain, DAOs etc.
@@ -305,3 +309,10 @@ His explanation of why platform dominance e.g. of Amazon, Google, Facebook etc i
 ### Other critiques
 
 * Jonathan Mann thread on twitter: https://twitter.com/songadaymann/status/1486118084322762752. Basic thesis: I largely agree *and* maybe there is some good stuff in there so don't throw the whole thing out.
+
+## Where next
+
+- [Are NFTs good for artists?](/claims/is-nfts-artists): our answer to one of the film's central questions
+- [High control group](/concepts/high-control-group): the term behind the film's chapter on crypto communities
+- [Are crypto assets predatory investments?](/claims/is-predatory): who ends up bearing the losses
+- [Can web3 revolutionize cooperation?](/guide#claim-web3-can-help-revolutionize-cooperation): our full analysis of the claims made for DAOs (the big picture)

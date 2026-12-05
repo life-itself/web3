@@ -1,3 +1,7 @@
+---
+title: Ponzi Scheme
+description: "A Ponzi scheme pays old investors with new investors' money until it collapses. Its five defining features, and why crypto assets are often likened to one."
+---
 # Ponzi Scheme
 A type of investment fraud in which old investors are paid out from an influx of new investors. These type of schemes are ultimately unsustainable and are destined to collapse when outflows exceed inflows or the operators abscond with the funds. There are five distinguishing characteristics of a Ponzi scheme:
 
@@ -12,6 +16,13 @@ The mechanism by which new investors are brought in, and by which the operators 
 Some participants can make money investing in Ponzi schemes, but the basic fact is that most participants will lose money. Thus Investing in Ponzi schemes has a negative [expected return](expected-return.md) and are [negative sum](../claims/is-negative-sum.md).
 
 [Crypto assets](cryptoasset.md) are often referred to as market-obscured or self-organizing Ponzi schemes because of their nearly identical payout structure.
+
+## Where next
+
+- [Ponzinomics](/concepts/ponzinomics): the term for Ponzi-like crypto schemes
+- [Is investing in crypto assets a negative-sum game?](/claims/is-negative-sum): why most participants lose
+- [Are crypto assets a bubble?](/claims/is-bubble): a related way of reading crypto prices
+- [Guide to Crypto and Web3](/guide): our verdicts on the main claims for crypto (the big picture)
 
 ## References
 1. Krugman, Paul. 2018. ‘Bitcoin Is Basically a Ponzi Scheme’. The Seattle Times 30. https://www.seattletimes.com/opinion/bitcoin-is-basically-a-ponzi-scheme/.

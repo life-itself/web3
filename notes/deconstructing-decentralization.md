@@ -2,7 +2,7 @@
 title: Walch, Angela. Deconstructing 'Decentralization'; Exploring the Core Claim of Crypto Systems
 date: 2022-05-10
 created: 2022-05-10
-description: "A summary of Angela Walch's 2019 paper 'Deconstructing 'Decentralization': Exploring the Core Claim of Crypto Systems'. Walch demonstrates how pervasive the belief that blockchains are ‘decentralized’ has become, and demonstrates that blockchains’ level of ‘decentralization’ is being used to draw conclusions about, and make decisions regarding, these systems. Walch argues that if ‘decentralized’ is 'transitioning from a marketing term for cryptoassets to one of legal import, we must be clear about what we mean when we describe blockchain networks or systems as ‘decentralized''."
+description: "Summary of Angela Walch's paper on what 'decentralized' really means for blockchains, and why the label is a weak basis for crypto law and regulation."
 featured: false
 aliases: notes/deconstructing-decentralization.md
 ---
@@ -127,6 +127,13 @@ _There are sites of concentrated power in permissionless blockchain systems: cor
 ## Conclusion
 
 * **Making decisions based on an unsubstantiated conclusion that a given blockchain is ‘decentralized’ is highly problematic. Courts, regulators, and even potential users of crypto assets should use other factors to inform their decisions about a blockchain.**
+
+## Where next
+
+- [Is web3 decentralized?](/claims/is-web3-decentralized): our answer to the question this paper raises
+- [Decentralization](/concepts/decentralization): the concept in brief
+- [Recentralization](/concepts/recentralization): when projects that claim decentralization end up centrally controlled
+- [Guide to Crypto and Web3](/guide): our verdicts on the main claims for crypto (the big picture)
 
 ***
 

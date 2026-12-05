@@ -1,9 +1,20 @@
+---
+title: Multi-level Marketing Scheme
+description: "A multi-level marketing (MLM) scheme is a pyramid-style selling model that rewards recruitment. What it is and why critics compare crypto and NFTs to MLMs."
+---
 # Multi-level Marketing Scheme
 A multilevel marketing scheme is a type of [pyramid scheme](pyramid-scheme.md) where participants are recruited into a "direct selling" program in which requires participants to purchase a fixed quantity of a product and sell it directly on a peer to peer basis to their friends and family.  Participants are also typically disproportionately rewarded from recruiting other participants into the scheme who themselves must purchase products from the company, thus creating the requirement for an infinite chain of [greater fools](greater-fool-theory.md) that must enter into the scheme in order for participants to recoup their loses.
 
 Because of [regulatory capture](regulatory-capture.md) some MLM schemes are legal in the United States, although others have been shut down as illeal pyramid schemes. MLM schemes are largely perceived as being a form of predatory investing that preys on financially disadvantaged and marginalised groups who have been [shut out](predatory-inclusion.md) of other opportunities.
 
 See also [Pyramid scheme](pyramid-scheme.md), [Ponzi scheme](ponzi-scheme.md), and [zero-sum game](zero-sum-game.md).
+
+## Where next
+
+- [Are crypto assets predatory investments?](/claims/is-predatory): the crypto version of the same concern
+- [Predatory inclusion](/concepts/predatory-inclusion): how excluded groups are drawn into bad deals
+- [Line Goes Up by Dan Olson](/notes/olson-2022-line-go-up): a documentary that likens NFTs and play-to-earn to MLMs
+- [Guide to Crypto and Web3](/guide): our verdicts on the main claims for crypto (the big picture)
 
 ## References
 1. Mims, Christopher. n.d. ‘NFTs, Cryptocurrencies and Web3 Are Multilevel Marketing Schemes for a New Generation - WSJ’. Accessed 14 March 2022. https://www.wsj.com/articles/nfts-cryptocurrencies-and-web3-are-multilevel-marketing-schemes-for-a-new-generation-11645246824.

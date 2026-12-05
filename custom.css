@@ -1,0 +1,2 @@
+/* Keep the navbar site name on one line */
+.site-navbar-site-name { white-space: nowrap; }

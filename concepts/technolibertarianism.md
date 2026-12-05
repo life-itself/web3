@@ -1,3 +1,7 @@
+---
+title: Technolibertarianism
+description: "Technolibertarianism is the belief that technology can secure liberty and free markets without the state. What it is and why it matters for crypto."
+---
 # Technolibertarianism
  Technolibertarianism is an extension of [libertarianism](../libertarianism.md) with the belief that technology is a liberatory force to ensure civil liberties, encourage the operation of free markets without government intervention and avoid over-regulation.
 
@@ -5,6 +9,13 @@ Technolibertarianism is particularly aligned with the use of cryptography, [cryp
 the financial lives of citizens. The ideology is predicated on a distrust of institutions and command-and-control structures, and a preference for technical solutions with  philosophical appeals to [decentralization](../decentralization.md).
 
 See also [cryptoanarchism](../cryptoanarchism.md), [libertarianism](../libertarianism.md), and [post-state-technocracy](../../notes/post-state-technocracy.md).
+
+## Where next
+
+- [Crypto as an anti-authoritarian force](/guide#claim-crypto-can-act-as-an-anti-authoritarian-force): our deep dive on a claim rooted in this outlook (the big picture)
+- [Is bitcoin a means to counter authoritarian regimes?](/claims/is-authoritarianism): the claim tested on its own terms
+- [Is private money desirable?](/claims/is-private-money): money issued without the state
+- [Market Fundamentalism](/notes/market-fundamentalism): the related view that unregulated crypto markets are a good thing
 
 ## References
 1. Wolf, Martin. 2019. ‘The Libertarian Fantasies of Cryptocurrencies’. Financial Times, February. https://www.ft.com/content/eeeacd7c-2e0e-11e9-ba00-0251022932c8.

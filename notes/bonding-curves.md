@@ -1,3 +1,7 @@
+---
+title: Bonding Curves
+description: "A bonding curve is an algorithm for issuing crypto tokens at a price that changes over time. Notes on how they work and why critics liken them to pyramids."
+---
 # Bonding Curves
 
 In essence a bonding curve is just an algorithm for issuing tokens (ie. equity) over time at a varying price. Usually price goes up (or, equivalently number of tokens issues for given bitcoin/ether etc goes down).
@@ -34,6 +38,13 @@ There's an analogy here for me with knot theory and working out whether somethin
 Note the:
 
 > making it very similar to a pyramid scheme
+
+## Where next
+
+- [From Bonding Curves to Commons Market Makers](/notes/emmett-slater-2022-bonding-curves-commons): notes on a proposal to use them for funding commons
+- [Continuous Organizations](/notes/continuous-organizations): notes on the organisation model mentioned in the quote above
+- [Zero sum game](/concepts/zero-sum-game): the concept behind the pyramid critique
+- [Can crypto help solve the public goods problem?](/guide#claim-crypto-can-help-solve-the-public-goods-problem): our full analysis of token-based funding for public goods (the big picture)
 
 # TODO
 

@@ -1,3 +1,7 @@
+---
+title: Secretary Janet Yellen's Remarks
+description: "Janet Yellen's 2022 speech on digital assets, annotated in plain English: what it signals for US crypto regulation and 'responsible innovation'."
+---
 # Secretary Janet Yellen's Remarks
 
 Secretary of the Treasury Janet L. Yellen delivered remarks on digital assets policy, innovation, and regulation at American University’s Kogod School of Business Center for Innovation.
@@ -189,3 +193,10 @@ There is a lot of debate about this topic inside the administration.
 Democracy involves public debate. Debate is good. This is how America progresses.
 
 ***
+
+## Where next
+
+- [Fintech Incrementalism and Responsible Innovation](/notes/fintech-incrementalism-and-responsible-innovation): our deep dive on the 'responsible innovation' view
+- [What consumer protections exist for crypto assets?](/claims/is-consumer-protections): a gap the speech points to
+- [Do crypto assets pose systemic risk to the larger economy?](/claims/is-systemic-risk): the financial-stability question
+- [Should crypto remain outside securities regulation?](/guide#claim-crypto-should-remain-outside-of-securities-regulation): our deep dive on regulating crypto (the big picture)

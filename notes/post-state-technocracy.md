@@ -2,7 +2,7 @@
 title: Web3 and Post-State Technocracy
 created: 2022-03-21
 date: 2022-02-17
-description: "In this episode we explore the aspirational transition from the existing US-led international order to a world in which blockchain technology and technocracy are the new foundations for global human governance."
+description: "Can blockchain-based 'network states' replace nation states? Our podcast episode steel-mans the post-state technocracy vision for web3, then critiques it."
 image: /img/post-state-technocracy.jpg
 youtube: https://www.youtube.com/watch?v=gZ0iCJkM3PU
 podcast: https://anchor.fm/life-itself/episodes/On-Web3-and-Post-State-Technocracy-with-Stephen-Diehl--Rufus-Pollock-e1g4cpe
@@ -216,6 +216,12 @@ Topic Timestamps
 59:19 – Ontological critique: human nature, cultural embeddedness, comparison to Marx's flawed assumptions
 1:03:06 – Closing thoughts: Esperanto analogy, techno-solutionism vs. organic institution-building, sign-off
 
+## Where next
+
+- [Networked states in our guide](/guide#claim-blockchain-can-and-should-be-used-to-create-networked-states-to-replace-existing-nation-states): where this deep dive fits among our verdicts (the big picture)
+- [Do crypto assets pose a risk to the state?](/claims/is-risk-to-state): the related FAQ
+- [Bitcoin as an Anti-Authoritarian Force](/notes/bitcoin-as-anti-authoritarian): the next deep dive in the series on crypto and political power
+- [Technolibertarianism](/concepts/technolibertarianism): the outlook behind the network-state idea
 
 ***
 
