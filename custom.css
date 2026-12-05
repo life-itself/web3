@@ -189,7 +189,9 @@ svg a.tr-link:hover text, svg a.tr-link:hover tspan { fill: var(--color-accent);
 .rendered-mdx:not(.is-plain) h2 + h3, .rendered-mdx:not(.is-plain) h2 + h4 { margin-top: 1em; }
 
 /* Listing pages (notes, concepts): ruled rows on the paper, not white cards */
-.list-component-item { background: transparent; border: 0; border-top: 1px solid var(--mks-rule); border-radius: 0; box-shadow: none; }
+.list-component-item { background: transparent !important; border: 0 !important; border-top: 1px solid var(--mks-rule) !important; border-radius: 0 !important; box-shadow: none !important; padding-left: 0 !important; padding-right: 0 !important; }
+/* rows with no thumbnail: don't reserve the image column */
+.list-component-item:not(:has(.list-component-item-media)) .list-component-item-content { padding-left: 0 !important; }
 .list-component-item-headline { font-family: var(--font-heading); font-weight: 500; }
 .list-component-item-summary { font-family: var(--font-body); font-size: 15px; color: var(--mks-muted); }
 .list-component-item-media-img { filter: grayscale(1) contrast(1.03); }
