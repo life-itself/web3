@@ -9,7 +9,7 @@ showToc: false
 ### A project of Life Itself Labs & friends
 
 > [!note] Researched and written in 2022
-> This was Life Itself's 2022 sensemaking project on crypto and web3. The site is kept online as a reference; figures and examples date from then. Start with [the guide](/guide) for our verdicts.
+> This was Life Itself's 2022 sensemaking project on crypto and web3. Some figures and examples date from then; the claims, and the reasoning behind our verdicts, still apply. Start with [the guide](/guide) for our verdicts.
 
 [Web3](../../concepts/web3.md) is a huge phenomenon but it can be hard to make sense of. In 2022 we launched this collaborative initiative to address this. Our focus is on the economic and political aspects rather than the technical details.
 

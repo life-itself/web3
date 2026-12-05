@@ -36,14 +36,15 @@
 
 /* Inner pages: headings scaled to short concept pages, ink reference links. */
 .rendered-mdx a { text-underline-offset: 2px; }
-.rendered-mdx h2 { font-size: 1.65rem; }
-.rendered-mdx h3 { font-size: 1.3rem; }
+.rendered-mdx:not(.is-plain) h2 { font-size: 1.65rem; line-height: 1.25; margin-top: 2.2em; }
+.rendered-mdx:not(.is-plain) h3 { font-size: 1.3rem; }
 .rendered-mdx table th { font-family: var(--font-heading); font-weight: 500; }
 .rendered-mdx h2#references ~ ol, .rendered-mdx h2#references ~ ul, .rendered-mdx .footnotes { font-size: 14.5px; color: var(--w3-muted); }
 .rendered-mdx h2#references ~ ol a, .rendered-mdx h2#references ~ ul a, .rendered-mdx .footnotes a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--w3-rule); overflow-wrap: anywhere; }
 
 /* Let wide content (the question tree, tables) scroll inside its box on phones instead of widening the page */
 .site-body, .rendered-mdx, .layout-inner-center { min-width: 0; }
+.rendered-mdx.is-plain { width: 100%; }
 /* Question tree: let it use the page width on About, and keep prose underlines off its labels */
 .tree-breakout { width: min(1100px, calc(100vw - 2rem)); position: relative; left: 50%; transform: translateX(-50%); }
 .rendered-mdx svg a.tr-link:not(:hover), .rendered-mdx svg a.tr-link:not(:hover) * { text-decoration: none; }
