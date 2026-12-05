@@ -120,8 +120,8 @@ svg a.tr-link:hover text, svg a.tr-link:hover tspan { fill: var(--color-accent);
 .mks-verdicts td.mks-conf { color: var(--mks-muted); white-space: nowrap; font-family: var(--mks-mono); font-size: 13px; }
 
 /* Phone: the tree as a text tree (the SVG labels get too small) */
-.mks-tree-text { display: none; margin-top: 24px; font-family: var(--mks-mono); font-size: 12.5px; line-height: 1.75; background: var(--mks-paper-2); border: 1px solid var(--mks-rule); padding: 14px 16px; white-space: pre-wrap; }
-.mks-tree-text div { padding-left: 3ch; text-indent: -3ch; }
+.mks-tree-text { display: none; margin-top: 24px; font-family: var(--mks-mono); font-size: 12.5px; line-height: 1.5; background: var(--mks-paper-2); border: 1px solid var(--mks-rule); padding: 14px 16px; }
+.mks-tree-text div { white-space: pre-wrap; padding-left: 6ch; text-indent: -6ch; margin: 0 0 4px; }
 .mks-tree-text .q { font-weight: 500; padding-left: 0; text-indent: 0; }
 .mks-tree-text a { color: var(--color-foreground); text-decoration: none; }
 .mks-tree-text a:hover { color: var(--color-accent); }
