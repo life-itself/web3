@@ -14,7 +14,7 @@ showToc: false
 <h1 class="mks-h1">Making sense of crypto and web3</h1>
 <p class="mks-lede">We took the biggest claims made for crypto, built the strongest case for each with experts on both sides, and evaluated them.</p>
 <p class="mks-cta"><a class="mks-btn" href="/guide" data-umami-event="home-cta-guide">Read the guide</a> <a class="mks-btn mks-btn-2" href="/claims" data-umami-event="home-cta-claims">Explore the claims</a></p>
-<p class="mks-label mks-hint">The map of claims. Click any one to read what we found →</p>
+<p class="mks-label mks-hint">The map of claims. Click any one to read what we found.</p>
 </div>
 <div class="mks-hero-map">
 <div class="mks-tree mks-tree-svg">

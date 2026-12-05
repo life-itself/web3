@@ -129,7 +129,8 @@ svg a.tr-link:hover text, svg a.tr-link:hover tspan { fill: var(--color-accent);
 .mks-card:hover .mks-card-title { color: var(--color-accent); }
 
 /* The sketch */
-.mks-figure img { width: 100%; mix-blend-mode: multiply; }
+.mks-figure { background: #fff; border: 1px solid var(--mks-rule); padding: 24px 28px; box-shadow: 10px 10px 0 var(--mks-paper-2); }
+.mks-figure img { width: 100%; }
 
 /* Closing row: three ways in */
 .mks-three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
@@ -212,7 +213,9 @@ svg a.tr-link:hover text, svg a.tr-link:hover tspan { fill: var(--color-accent);
   .mks a.mks-part { border-right: 0; margin-right: 0; padding-right: 0; }
   .mks-verdicts td.mks-claim a { font-size: 18px; }
   .mks-verdicts td.mks-conf, .mks-verdicts th:last-child { display: none; }
-  .mks ul.mks-concepts { font-size: 18px; }
+  .mks ul.mks-concepts { font-size: 17px; columns: 2 7rem; column-gap: 20px; }
+  .mks-cards { grid-template-columns: minmax(0, 1fr); }
+  .mks-figure { padding: 12px; box-shadow: none; }
 }
 
 /* =======================
