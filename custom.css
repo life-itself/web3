@@ -1,2 +1,3 @@
-/* Keep the navbar site name on one line */
+/* Keep the navbar site name on one line, without overlapping the links */
+.site-navbar-site-title { flex-shrink: 0; }
 .site-navbar-site-name { white-space: nowrap; }

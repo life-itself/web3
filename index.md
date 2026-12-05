@@ -6,7 +6,7 @@ layout: plain
 showToc: false
 ---
 
-<section class="not-prose max-w-5xl mx-auto px-4 pt-12 pb-10">
+<section class="not-prose max-w-5xl mx-auto px-4 pt-28 pb-10">
   <p class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">Making Sense of <span class="text-amber-600 dark:text-yellow-400">Crypto &amp; Web3</span></p>
   <p class="mt-5 max-w-3xl text-lg sm:text-xl opacity-80">Big claims are made for crypto and web3. We steel-manned the biggest ones with experts from both sides, then evaluated them. Here is what we found, plus plain introductions to the ideas behind them.</p>
   <div class="mt-8 flex flex-wrap gap-3">
@@ -62,11 +62,12 @@ showToc: false
   <p class="mt-4"><a href="/concepts" class="underline">All 180 concepts, A–Z</a></p>
 </section>
 
-<div class="max-w-5xl mx-auto px-4 py-6 prose dark:prose-invert max-w-none">
+<section class="not-prose max-w-5xl mx-auto px-4 pt-10">
+  <h2 class="text-2xl sm:text-3xl font-extrabold">Dialogues and essays</h2>
+  <p class="mt-2 opacity-80">Conversations with technologists, economists and critics, and the essays that came out of them.</p>
+</section>
 
-## Dialogues and essays
-
-Conversations with technologists, economists and critics, and the essays that came out of them.
+<div class="max-w-5xl mx-auto px-4 pb-6">
 
 ```list
 from: notes
@@ -76,7 +77,7 @@ view: grid
 limit: 6
 ```
 
-[All dialogues and notes →](/notes)
+<p class="mt-2"><a href="/notes" class="underline">All dialogues and notes →</a></p>
 
 </div>
 
