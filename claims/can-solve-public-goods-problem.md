@@ -214,7 +214,7 @@ While it may be the case that traditional mechanisms for resolving the public go
 ### Deep dives and notes
 * [Deep Dive: Collective Action Problems & Climate Change](/notes/collective-action-problems-and-climate-change)
 * [Richard D. Bartlett, Stephen Reid & Rufus Pollock on Critical Exploration of Web3](/notes/richard-bartlett-and-stephen-reid)
-* [On the Potential of DAOs & Web3 with Jordan Hall & Rufus Pollock](/notes/on-the-potential-of-daos-and-web3)
+* [On the Potential of DAOs & Web3 with Jordan Hall & Rufus Pollock](/notes/on-the-potential-of-DAOs-and-Web3)
 * [Stephen Reid & Rufus Pollock on Worker Cooperatives and DAOs](/notes/on-worker-cooperatives)
 * [Open Collective, Steward Ownership & Exit to Community with Pia Mancini](/notes/pia-mancini-open-collective-dialogue)
 * [Regenerative Finance and Web3 for Public Goods](/notes/jeff-emmett-on-regenerative-finance)

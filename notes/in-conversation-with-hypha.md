@@ -10,4 +10,8 @@ featured: true
 aliases: notes/in-conversation-with-hypha.md
 ---
 
+![](https://youtu.be/wMjTzsVcwAM)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Hypha-DAO--Life-Itself-in-Conversation-e1lrng5)
+
 ***

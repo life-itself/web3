@@ -10,6 +10,10 @@ featured: true
 aliases: [Neo-metallism, neo-metallism]
 ---
 
+![](https://www.youtube.com/watch?v=_o7pRFLzJHY)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Stephen-Diehl-on-Web3--Bitcoin--Neometalism-e1f5rca)
+
 
 *Bitcoin is a digital gold, a [gold standard](../concepts/gold-standard.md) was a good idea, and thus that a "bitcoin-standard" – i.e. a new gold-standard built on bitcoin – is a good idea.*
 

@@ -9,6 +9,10 @@ featured: true
 aliases: notes/regenerative-finance.md
 ---
 
+![](https://youtu.be/31AoZgjTYwg)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Rufus-Pollock-and-Jeff-Emmett-on-Regenerative-Finance-and-Web3-for-Public-Goods-e1kq45q)
+
 * Wiki topic:  [Public Goods Problem](../[concepts/public-goods-problem)
 
 ***

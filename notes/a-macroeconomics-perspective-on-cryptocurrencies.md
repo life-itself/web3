@@ -9,3 +9,7 @@ podcast: https://anchor.fm/life-itself/episodes/A-Macroeconomics-Perspective-on-
 featured: true
 aliases: notes/a-macroeconomics-perspective-on-cryptocurrencies.md
 ---
+
+![](https://youtu.be/bLRsmn1Tsn8)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/A-Macroeconomics-Perspective-on-Cryptocurrencies-e1hv8b4)

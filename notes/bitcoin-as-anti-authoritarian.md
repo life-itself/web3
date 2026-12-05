@@ -13,6 +13,10 @@ claim:
   - confidence: HH
 ---
 
+![](https://youtu.be/U_-Bdx1mqS8)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Bitcoin-as-an-Anti-Authoritarian-Force-e1i25vg/a-a7gpq18)
+
 # Summary
 
 ## Claim steel-manned

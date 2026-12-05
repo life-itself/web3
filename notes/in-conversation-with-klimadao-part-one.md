@@ -10,6 +10,10 @@ featured: true
 aliases: notes/in-conversation-with-klimadao-part-one.md
 ---
 
+![](https://youtu.be/fHHxQAQW0co)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/KlimaDAO--Life-Itself-In-Conversation-Part-One-e1ilbra/a-a7gpq18)
+
 ***
 
 # Prelude

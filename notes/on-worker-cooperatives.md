@@ -10,4 +10,8 @@ featured: true
 aliases: notes/on-worker-cooperatives.md
 ---
 
+![](https://youtu.be/cLC6Dlc_VnI)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Stephen-Reid--Rufus-Pollock-on-Worker-Cooperatives-and-DAOs-e1kgk7j)
+
 ***

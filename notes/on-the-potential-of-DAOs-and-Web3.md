@@ -10,6 +10,10 @@ featured: true
 aliases: notes/on-the-potential-of-DAOs-and-Web3.md
 ---
 
+![](https://youtu.be/aQvpgYW0o7M)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Jordan-Hall-on-the-Potential-of-DAOs-e1f5rm9/a-a7gpq18)
+
 * Wiki topic:  [DAO](../concepts/dao.md)
 
 ***

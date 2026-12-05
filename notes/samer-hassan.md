@@ -10,6 +10,10 @@ featured: true
 aliases: notes/samer-hassan.md
 ---
 
+![](https://youtu.be/aYrzK3_vEvU)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Samer-Hassan--Rufus-Pollock-on-Decentralization--Platform-Monopolies-and-Web3-e1lcl38)
+
 ***
 
 # About

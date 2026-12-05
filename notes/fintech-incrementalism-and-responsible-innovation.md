@@ -10,6 +10,10 @@ featured: true
 aliases: notes/fintech-incrementalism-and-responsible-innovation.md
 ---
 
+![](https://www.youtube.com/watch?v=7rLQoTtwRSU)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Fintech-Incrementalism-and-Responsible-Innovation-e1gn02u)
+
 # Summary
 
 ## November 2022 update

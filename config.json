@@ -1,0 +1,90 @@
+{
+  "siteName": "Making Sense of Crypto and Web3",
+  "description": "Introductions to key concepts and ideas in crypto and web3. Plus in-depth evaluation of its potential impact.",
+  "image": "/img/home-page-screenshot-social-preview.png",
+  "favicon": "/img/life-itself-logo.svg",
+  "logo": "/img/life-itself-logo.svg",
+  "analytics": "G-9DL50W4DN9",
+  "theme": {
+    "theme": "letterpress",
+    "defaultMode": "dark",
+    "showModeSwitch": true
+  },
+  "showSidebar": false,
+  "showToc": true,
+  "showEditLink": true,
+  "enableSearch": true,
+  "nav": {
+    "title": "Crypto & Web3",
+    "links": [
+      {
+        "name": "About",
+        "href": "/about"
+      },
+      {
+        "name": "Guide",
+        "href": "/guide"
+      },
+      {
+        "name": "Claims",
+        "href": "/claims"
+      },
+      {
+        "name": "Concepts",
+        "href": "/concepts"
+      },
+      {
+        "name": "Library",
+        "href": "/library"
+      },
+      {
+        "name": "Index",
+        "href": "/all"
+      },
+      {
+        "name": "Contribute",
+        "href": "/contribute"
+      }
+    ]
+  },
+  "social": [
+    {
+      "label": "github",
+      "href": "https://github.com/life-itself/web3"
+    },
+    {
+      "label": "youtube",
+      "href": "https://www.youtube.com/channel/UCmBq3VO9w_MLTKD_CHsYN-Q"
+    },
+    {
+      "label": "x",
+      "href": "https://twitter.com/forlifeitself"
+    },
+    {
+      "label": "facebook",
+      "href": "https://www.facebook.com/forlifeitself"
+    },
+    {
+      "label": "instagram",
+      "href": "https://www.instagram.com/forlifeitself/"
+    }
+  ],
+  "contentExclude": [
+    "/journal",
+    "/templates",
+    "/dao",
+    "/sandbox"
+  ],
+  "contentHide": [
+    "/excalidraw",
+    "/assets",
+    "/img"
+  ],
+  "redirects": [
+    {
+      "from": "/notes/on-the-potential-of-daos-and-web3",
+      "to": "/notes/on-the-potential-of-DAOs-and-Web3",
+      "permanent": true
+    }
+  ]
+}

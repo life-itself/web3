@@ -12,6 +12,10 @@ claim:
   - confidence: HH
 ---
 
+![](https://www.youtube.com/watch?v=z2uAg-AIs-Y)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Are-Cryptocurrencies-Securities--The-Nature-of-Securities--Their-Relation-to-Crypto-Tokens-with-Stephen-Diehl-e1fph69)
+
 # Summary
 
 ## November 2022 update

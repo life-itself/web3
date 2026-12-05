@@ -9,9 +9,10 @@ featured: true
 aliases: notes/market-fundamentalism.md
 ---
 
-{/* https://www.youtube.com/watch?v=K5JtPTyc0y0 */}
+![](https://www.youtube.com/watch?v=K5JtPTyc0y0)
 
-{/* Podcast: https://anchor.fm/life-itself/episodes/Crypto--Traders-and-Unfettered-Financial-Markets-with-Stephen-Diehl-e1fgm2d */}
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Crypto--Traders-and-Unfettered-Financial-Markets-with-Stephen-Diehl-e1fgm2d)
+
 * Wiki topic:  [Market Fundamentalism](../concepts/market-fundamentalism.md)
 
 ***

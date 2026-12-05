@@ -10,4 +10,8 @@ featured: true
 aliases: notes/richard-bartlett-and-stephen-reid.md
 ---
 
+![](https://youtu.be/bBP5cKAbAug)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Richard-D--Bartlett--Stephen-Reid-on-Critical-Exploration-of-Web3-e1f5q1f/a-a7gpq18)
+
 ***

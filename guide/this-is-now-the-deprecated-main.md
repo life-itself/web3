@@ -2,7 +2,7 @@
 title: Guide to Crypto and Web3
 ---
 
-Big claims are being made for the potential of crypto and web3. We have engaged in a [multi-month project of research and analysis](about) to "make sense" of crypto and web3 and to evaluate the various claims being made for and against.
+Big claims are being made for the potential of crypto and web3. We have engaged in a [multi-month project of research and analysis](/about) to "make sense" of crypto and web3 and to evaluate the various claims being made for and against.
 
 We have spoken with technologists, economists, computer scientists, crypto skeptics and crypto enthusiasts. Much of the resulting material is published on this site. The culmination of our efforts is this guide. 
 

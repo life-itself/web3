@@ -10,6 +10,10 @@ featured: true
 aliases: notes/post-state-technocracy.md
 ---
 
+![](https://www.youtube.com/watch?v=gZ0iCJkM3PU)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/On-Web3-and-Post-State-Technocracy-with-Stephen-Diehl--Rufus-Pollock-e1g4cpe)
+
 * Wiki Topic: [Post-state technocracy](../concepts/post-state-technocracy.md)
 
 ***

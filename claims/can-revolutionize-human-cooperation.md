@@ -149,7 +149,7 @@ Similarly, due to a number of factors including the structure and regulation of 
 * [Stephen Reid & Rufus Pollock on Worker Cooperatives and DAOs](/notes/on-worker-cooperatives)
 * [In conversation with Hypha](/notes/in-conversation-with-hypha) 
 * [Deep Dive: Web3 and Post-State Technocracy](/notes/post-state-technocracy)
-* [On the Potential of DAOs & Web3 with Jordan Hall & Rufus Pollock](/notes/on-the-potential-of-daos-and-web3)
+* [On the Potential of DAOs & Web3 with Jordan Hall & Rufus Pollock](/notes/on-the-potential-of-DAOs-and-Web3)
 * * [Open Collective, Steward Ownership & Exit to Community with Pia Mancini](/notes/pia-mancini-open-collective-dialogue)
 * * [Making Sense of KlimaDao](/notes/klimadao.finance)
 

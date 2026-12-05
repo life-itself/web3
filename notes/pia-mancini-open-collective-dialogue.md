@@ -10,6 +10,10 @@ featured: true
 aliases: notes/pia-mancini-open-collective-dialogue.md
 ---
 
+![](https://www.youtube.com/watch?v=C2KYJiQVtIM)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Open-Collective--Steward-Ownership--Exit-to-Community-with-Pia-Mancini-e1hkltv/a-a7gpq18)
+
 # Dialogue with Pia Mancini on Open Collective
 
 [![pia-mancini-open-collective-dialog-2022-04-08.excalidraw](/excalidraw/pia-mancini-open-collective-dialog-2022-04-08.excalidraw.svg)](/excalidraw/pia-mancini-open-collective-dialog-2022-04-08.excalidraw.svg)

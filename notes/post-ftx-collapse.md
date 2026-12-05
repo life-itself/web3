@@ -10,6 +10,10 @@ featured: true
 aliases: notes/post-ftx-collapse.md
 ---
 
+![](https://youtu.be/ApxGyyCbYpM)
+
+🎧 [Listen to this podcast](https://spotifyanchor-web.app.link/e/mNcbxAaLYub)
+
 ***
 
 # Summary

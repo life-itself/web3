@@ -271,7 +271,7 @@ As has become a recurring theme in many of our web3 evaluations, the deficiency 
 * [Cryptoasset](/concepts/cryptoasset)
 * [Currency](/concepts/currency)
 * [Value](/concepts/value)
-* [NFT](/concepts/NFT)
+* [NFT](/concepts/nft)
 * [Whale](/concepts/whale)
 
 ## FAQs

@@ -10,4 +10,8 @@ featured: true
 aliases: notes/cory-doctorow-on-blockchain.md
 ---
 
+![](https://youtu.be/1eUMD5MoQdo)
+
+🎧 [Listen to this podcast](https://anchor.fm/life-itself/episodes/Cory-Doctorow-on-Blockchain--Crypto--Web3-e1hmcfk/a-a7gpq18)
+
 ***
