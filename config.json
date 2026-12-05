@@ -68,6 +68,7 @@
   "contentExclude": [
     "/dao",
     "/guide/this-is-now-the-deprecated-main.md",
+    "/img/tree/question-tree.md",
     "/journal",
     "/sandbox",
     "/templates"
@@ -87,6 +88,11 @@
       "from": "/guide/this-is-now-the-deprecated-main",
       "to": "/guide",
       "permanent": true
+    },
+    {
+      "from": "/tree",
+      "to": "/about#question-tree",
+      "permanent": false
     }
   ],
   "umami": {

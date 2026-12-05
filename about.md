@@ -46,9 +46,11 @@ We think good sensemaking begins by clarifying and agreeing the questions we wan
 * Given our evaluations, what should we do? Should we support and/or improve web3 technology, or, alternatively, restrict it? How does this differ across different uses (e.g. [DAOs](../../concepts/dao.md) vs [NFTs](../../concepts/nft.md))? How should we do this?
 * More generally, what options are there both in web3 and beyond to fulfil on the aspirations voiced for it? And thus, how should we direct our attention, time and [money](../../concepts/money.md) most effectively to realize these aspirations whether via web3 or other means?
 
-And here is our full structured tree of questions:
+<a id="question-tree"></a>And here is our full structured tree of questions. Click any question to go to the page that answers it.
 
-[![](/img/Web3_What_is_the_evaluation_of_the_various_claims_ve_or_-ve_for_web3crypto_and_the_supporting_reasoningsensemaking_so_that__we_collectively_as_individuals_societies_etc_make_good_choices_te_the_technology_wh_awh0yl.png)](https://coggle.it/diagram/Yh-L7j5DfRykGi7e/t/web3-what-is-the-evaluation-polarizing-way-as-possible)
+<div class="not-prose my-8 overflow-x-auto rounded-lg bg-white p-2 sm:p-4 border border-slate-200">
+<object data="/img/tree/question-tree.svg" type="image/svg+xml" aria-label="Map of the questions behind this project; each question links to the page that answers it" style="display:block;width:100%;min-width:720px;aspect-ratio:1090/678"><img src="/img/tree/question-tree.png" alt="Map of the questions behind this project" style="width:100%"/></object>
+</div>
 
 ## Our Approach
 

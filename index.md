@@ -16,7 +16,13 @@ showToc: false
   <p class="mt-6 text-sm opacity-70">A 2022 sensemaking project by <a href="https://lifeitself.org/" class="underline">Life Itself</a> and collaborators, kept online as a reference.</p>
 </section>
 
-<!--TREE-->
+<section class="not-prose max-w-5xl mx-auto px-4 py-10">
+  <h2 class="text-2xl sm:text-3xl font-extrabold">The questions we asked</h2>
+  <p class="mt-2 opacity-80">Our map of the inquiry. Click any question to go to the page that answers it.</p>
+  <div class="mt-6 overflow-x-auto rounded-lg bg-white p-2 sm:p-4 border border-slate-200">
+    <object data="/img/tree/question-tree.svg" type="image/svg+xml" aria-label="Map of the questions behind this project; each question links to the page that answers it" style="display:block;width:100%;min-width:720px;aspect-ratio:1090/678"><img src="/img/tree/question-tree.png" alt="Map of the questions behind this project" style="width:100%"/></object>
+  </div>
+</section>
 
 <section class="not-prose max-w-5xl mx-auto px-4 py-10">
   <h2 class="text-2xl sm:text-3xl font-extrabold">What we found</h2>

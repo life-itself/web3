@@ -23,6 +23,14 @@ It is important that we make good choices about crypto and web3. Ultimately, we 
 
 We also explored five further claims in [deep dive conversations](#deep-dive-notes) (networked states, crypto as anti-authoritarian, unfettered markets, fintech evolution, securities regulation), and answer common questions in the [FAQs](#faqs).
 
+## The questions we asked
+
+This map shows how the guide fits the wider inquiry. Click any question to go to the page that answers it.
+
+<div class="not-prose my-8 overflow-x-auto rounded-lg bg-white p-2 sm:p-4 border border-slate-200">
+<object data="/img/tree/question-tree.svg" type="image/svg+xml" aria-label="Map of the questions behind this project; each question links to the page that answers it" style="display:block;width:100%;min-width:720px;aspect-ratio:1090/678"><img src="/img/tree/question-tree.png" alt="Map of the questions behind this project" style="width:100%"/></object>
+</div>
+
 The guide is split into 3 sections:
 
 * **Full analyses** provide comprehensive and authoritative analyses of the biggest claims being made in the space. We analyse the following claims:
