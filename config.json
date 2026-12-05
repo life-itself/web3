@@ -6,9 +6,9 @@
   "logo": "/img/life-itself-logo.svg",
   "analytics": "G-9DL50W4DN9",
   "theme": {
-    "theme": "letterpress",
+    "theme": "lessflowery",
     "defaultMode": "light",
-    "showModeSwitch": true
+    "showModeSwitch": false
   },
   "showSidebar": false,
   "showToc": true,
