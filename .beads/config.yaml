@@ -74,3 +74,5 @@
 # sync.remote: "git+https://github.com/life-itself/web3.git"
 export:
     auto: false
+sync:
+    remote: "git+https://github.com/life-itself/web3.git"
