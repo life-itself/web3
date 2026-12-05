@@ -86,5 +86,9 @@
       "to": "/notes/on-the-potential-of-DAOs-and-Web3",
       "permanent": true
     }
-  ]
+  ],
+  "umami": {
+    "websiteId": "693fe186-2f30-4991-943a-2ac258612ee6",
+    "src": "https://umami.lifeitself.org/script.js"
+  }
 }
