@@ -1,3 +1,5 @@
 /* Keep the navbar site name on one line, without overlapping the links */
 .site-navbar-site-title { flex-shrink: 0; }
 .site-navbar-site-name { white-space: nowrap; }
+/* Let wide content (the question tree, tables) scroll inside its box on phones instead of widening the page */
+.site-body, .rendered-mdx { min-width: 0; }
