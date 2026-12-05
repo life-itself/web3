@@ -71,4 +71,6 @@
 # - linear.api_key  → use LINEAR_API_KEY env var instead
 # - github.token    → use GITHUB_TOKEN env var instead
 
-sync.remote: "git+ssh://git@github.com/life-itself/web3.git"
+# sync.remote: "git+https://github.com/life-itself/web3.git"
+export:
+    auto: false
