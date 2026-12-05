@@ -1,7 +1,7 @@
 ---
 title: Making Sense of Crypto and Web3
 description: "Life Itself's 2022 guide to crypto and web3: the big claims made for it, our verdicts on each, and plain introductions to 180 key concepts."
-image: /img/home-page-screenshot-social-preview.png
+image: /img/social-preview.png
 layout: plain
 showToc: false
 ---
