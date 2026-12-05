@@ -33,7 +33,6 @@ from: notes
 where:
   featured: true
 view: grid
-limit: 6
 ```
 
 [See all releases →](/notes)
