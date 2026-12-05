@@ -6,10 +6,7 @@ showToc: false
 
 ## The politics and economics of DAOs, crypto and blockchain
 
-### A project of Life Itself Labs & friends
-
-> [!note] Researched and written in 2022
-> This was Life Itself's 2022 sensemaking project on crypto and web3. Some figures and examples date from then; the claims, and the reasoning behind our verdicts, still apply. Start with [the guide](/guide) for our verdicts.
+### A project of Life Itself
 
 [Web3](../../concepts/web3.md) is a huge phenomenon but it can be hard to make sense of. In 2022 we launched this collaborative initiative to address this. Our focus is on the economic and political aspects rather than the technical details.
 
@@ -66,7 +63,9 @@ We intend to take a distinctive approach. It has three key, layered components:
 
 First, we distinguish the key claims being made and the underlying aspiration behind them. For example, “blockchain allows for easier collaborative decision making” connects to an aspiration of more democratic governance. This brings clarity to the discussion: claims are atomic, well-defined and separate but connected to aspirations.
 
-[![](/img/Web3_Taxonomy_of_Aspirations_and_Claims_m4bmpq.png)](https://coggle.it/diagram/YnpnzQ8o3JWk-DSu/t/web3-taxonomy-of-aspirations-and-claims)
+[![The claims made for and against crypto and web3, grouped by aspiration](/img/tree/claims-tree.svg)](/claims)
+
+*The claims, grouped by the hope behind them. [Open the clickable map](/claims).*
 
 Second, we transparently structure and steel-man the claims. In particular, using hypothesis trees we can break down a larger claim into sub-claims. For example, “blockchain allows for easier collaborative decision making” could break down into the claims: “a major problem for collaborative decision making is creating and tracking votes, especially at scale” and “blockchain makes it easier to create and track votes”. We combine this structured approach with the principle of generosity or steel-manning: creating the best version of any claim or thesis.
 

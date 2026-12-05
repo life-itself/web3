@@ -2,9 +2,6 @@
 title: Guide to Crypto and Web3
 ---
 
-> [!note] Researched and written in 2022
-> This guide is the culmination of Life Itself's 2022 sensemaking project on crypto and web3. Some figures and examples date from then; the claims, and the reasoning behind our verdicts, still apply.
-
 Big claims are being made for the potential of crypto and web3. We have engaged in a [multi-month project of research and analysis](/about) to "make sense" of crypto and web3 and to evaluate the various claims being made for and against.
 
 We have spoken with technologists, economists, computer scientists, crypto skeptics and crypto enthusiasts. Much of the resulting material is published on this site. The culmination of our efforts is this guide. 
