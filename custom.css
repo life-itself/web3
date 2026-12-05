@@ -2,7 +2,7 @@
 .site-navbar-site-title { flex-shrink: 0; }
 .site-navbar-site-name { white-space: nowrap; }
 /* Let wide content (the question tree, tables) scroll inside its box on phones instead of widening the page */
-.site-body, .rendered-mdx { min-width: 0; }
+.site-body, .rendered-mdx, .layout-inner-center { min-width: 0; }
 /* Question tree: let it use the page width on About, and keep prose underlines off its labels */
 .tree-breakout { width: min(1100px, calc(100vw - 2rem)); position: relative; left: 50%; transform: translateX(-50%); }
 .rendered-mdx svg a.tr-link:not(:hover), .rendered-mdx svg a.tr-link:not(:hover) * { text-decoration: none; }
