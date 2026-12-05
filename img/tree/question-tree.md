@@ -3,7 +3,7 @@
 kind: question
 
 - [What should we make of crypto and web3?](https://web3.lifeitself.org/guide)
-  - **[Aspirations:](https://web3.lifeitself.org/claims#taxonomy-of-aspirations-and-claims)** what hopes and problems does the movement speak to?
+  - **[Aspirations:](https://web3.lifeitself.org/claims#taxonomy-of-aspirations-and-claims)** what hopes does the movement speak to?
     - [Which aspirations matter most?](https://web3.lifeitself.org/claims#taxonomy-of-aspirations-and-claims)
     - [Which political ideologies lie behind them?](https://web3.lifeitself.org/concepts/technolibertarianism)
   - **[Evaluation:](https://web3.lifeitself.org/guide#our-verdicts-at-a-glance)** can web3 deliver, what else could, and at what risk?
