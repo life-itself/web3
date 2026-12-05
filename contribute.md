@@ -1,5 +1,8 @@
 # Contribute
 
+> [!note] This project concluded in 2022
+> The site is kept as a reference and is not actively maintained. Corrections and feedback are still welcome via [GitHub](https://github.com/life-itself/web3).
+
 This is an open collaborative project. We already have a variety of partners and contributors and we'd love to have more! Here are some of the ways you can get involved:
 
 ### If you like research and writing

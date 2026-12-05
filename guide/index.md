@@ -2,11 +2,26 @@
 title: Guide to Crypto and Web3
 ---
 
+> [!note] Researched and written in 2022
+> This guide is the culmination of Life Itself's 2022 sensemaking project on crypto and web3. It is kept online as a reference; figures and examples date from then.
+
 Big claims are being made for the potential of crypto and web3. We have engaged in a [multi-month project of research and analysis](/about) to "make sense" of crypto and web3 and to evaluate the various claims being made for and against.
 
 We have spoken with technologists, economists, computer scientists, crypto skeptics and crypto enthusiasts. Much of the resulting material is published on this site. The culmination of our efforts is this guide. 
 
 It is important that we make good choices about crypto and web3. Ultimately, we must decide whether to support, improve or restrict them. And to do so in as constructive, intersectional and depolarizing way as possible. This guide is a resource for doing so.
+
+## Our verdicts at a glance
+
+| Claim | Verdict | Confidence |
+| --- | --- | --- |
+| [Bitcoin will (and should) become the new gold standard](#claim-bitcoin-will-and-should-become-the-new-gold-standard) | False | High |
+| [Crypto will provide better payment and remittance services](#claim-crypto-will-provide-better-payment-and-remittance-services) | Largely false | High |
+| [Crypto can help solve the public goods problem](#claim-crypto-can-help-solve-the-public-goods-problem) | False | High |
+| [Web3 can help revolutionize cooperation](#claim-web3-can-help-revolutionize-cooperation) | Largely false | Medium-high |
+| [Crypto can provide better means of financializing non-financial value](#claim-crypto-can-provide-better-means-of-financializing-non-financial-value) | Largely false | Medium-high |
+
+We also explored five further claims in [deep dive conversations](#deep-dive-notes) (networked states, crypto as anti-authoritarian, unfettered markets, fintech evolution, securities regulation), and answer common questions in the [FAQs](#faqs).
 
 The guide is split into 3 sections:
 
@@ -17,7 +32,7 @@ The guide is split into 3 sections:
   * [Web3 can help revolutionize cooperation](#claim-web3-can-help-revolutionize-cooperation)
   * [Crypto can provide better means of financializing non-financial value](#claim-crypto-can-provide-better-means-of-financializing-non-financial-value)
 
-* **Deep dive notes** are detailed analysis notes from our deep dive conversations, which have not yet been formatted and expanded into full analyses. [You can help!](/meta/editing.md) We've undertaken deep dives on the following claims:
+* **Deep dive notes** are detailed analysis notes from our deep dive conversations. They were not expanded into full analyses. We undertook deep dives on the following claims:
   * [Blockchain can (and should) be used to create “networked states” to replace existing nation states](#claim-blockchain-can-and-should-be-used-to-create-networked-states-to-replace-existing-nation-states)
   * [Crypto can act as an anti-authoritarian force](#claim-crypto-can-act-as-an-anti-authoritarian-force)
   * [The crypto space is just an unfettered market, and there’s nothing wrong with that](#claim-the-crypto-space-is-just-an-unfettered-market-and-theres-nothing-wrong-with-that)
@@ -199,7 +214,7 @@ See here for our full analysis of the claim: [Web3 provides better mechanisms fo
 #
 # Deep dive notes
 
-These notes are attached to deep dive conversations covering certain claims or sets of claims. They do rigorously analyze the positions they explore, however these analyses are in note form and are thus rougher and less ocomprehensive than the ones above. If you'd like to help improve them then take a look at our [contributor guide](/meta/editing.md). For an example of what a complete evaluation looks like, see our [analysis of web3 and the public goods problem](/claims/can-solve-public-goods-problem.md).
+These notes are attached to deep dive conversations covering certain claims or sets of claims. They do rigorously analyze the positions they explore, however these analyses are in note form and are thus rougher and less comprehensive than the ones above. For an example of what a complete evaluation looks like, see our [analysis of web3 and the public goods problem](/claims/can-solve-public-goods-problem.md).
 
 ## Claim: Blockchain can (and should) be used to create “networked states” to replace existing nation states
 

@@ -7,7 +7,7 @@
   "analytics": "G-9DL50W4DN9",
   "theme": {
     "theme": "letterpress",
-    "defaultMode": "dark",
+    "defaultMode": "light",
     "showModeSwitch": true
   },
   "showSidebar": false,
@@ -17,10 +17,6 @@
   "nav": {
     "title": "Crypto & Web3",
     "links": [
-      {
-        "name": "About",
-        "href": "/about"
-      },
       {
         "name": "Guide",
         "href": "/guide"
@@ -34,16 +30,16 @@
         "href": "/concepts"
       },
       {
+        "name": "Notes",
+        "href": "/notes"
+      },
+      {
         "name": "Library",
         "href": "/library"
       },
       {
-        "name": "Index",
-        "href": "/all"
-      },
-      {
-        "name": "Contribute",
-        "href": "/contribute"
+        "name": "About",
+        "href": "/about"
       }
     ]
   },
@@ -70,10 +66,11 @@
     }
   ],
   "contentExclude": [
-    "/journal",
-    "/templates",
     "/dao",
-    "/sandbox"
+    "/guide/this-is-now-the-deprecated-main.md",
+    "/journal",
+    "/sandbox",
+    "/templates"
   ],
   "contentHide": [
     "/excalidraw",
@@ -85,10 +82,65 @@
       "from": "/notes/on-the-potential-of-daos-and-web3",
       "to": "/notes/on-the-potential-of-DAOs-and-Web3",
       "permanent": true
+    },
+    {
+      "from": "/guide/this-is-now-the-deprecated-main",
+      "to": "/guide",
+      "permanent": true
     }
   ],
   "umami": {
     "websiteId": "693fe186-2f30-4991-943a-2ac258612ee6",
     "src": "https://umami.lifeitself.org/script.js"
+  },
+  "footer": {
+    "navigation": [
+      {
+        "title": "Explore",
+        "links": [
+          {
+            "name": "Guide",
+            "href": "/guide"
+          },
+          {
+            "name": "Claims",
+            "href": "/claims"
+          },
+          {
+            "name": "Concepts",
+            "href": "/concepts"
+          },
+          {
+            "name": "Notes",
+            "href": "/notes"
+          },
+          {
+            "name": "A-Z index",
+            "href": "/all"
+          }
+        ]
+      },
+      {
+        "title": "Project",
+        "links": [
+          {
+            "name": "About",
+            "href": "/about"
+          },
+          {
+            "name": "Library",
+            "href": "/library"
+          },
+          {
+            "name": "Contribute",
+            "href": "/contribute"
+          },
+          {
+            "name": "Life Itself",
+            "href": "https://lifeitself.org"
+          }
+        ]
+      }
+    ]
   }
 }

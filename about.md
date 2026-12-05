@@ -4,7 +4,10 @@
 
 ### A project of Life Itself Labs & friends
 
-[Web3](../../concepts/web3.md) is a huge phenomenon but it can be hard to make sense of. We're launching this collaborative initiative to address this. Our focus is on the economic and political aspects rather than the technical details.
+> [!note] Researched and written in 2022
+> This was Life Itself's 2022 sensemaking project on crypto and web3. The site is kept online as a reference; figures and examples date from then. Start with [the guide](/guide) for our verdicts.
+
+[Web3](../../concepts/web3.md) is a huge phenomenon but it can be hard to make sense of. In 2022 we launched this collaborative initiative to address this. Our focus is on the economic and political aspects rather than the technical details.
 
 We will be steel-manning the key claims made by proponents of web3 through conscious, critical and open-minded dialog with a diverse set of experts. Then teasing out the underlying hypotheses and assumptions and engaging in rigorous and constructive critique. Finally, we look at the overall aspirations of the web3 movement and examine how these might be achieved, whether through improvements to [blockchain](../../concepts/blockchain.md) based approaches or by other means.
 
@@ -28,7 +31,7 @@ We will be steel-manning the key claims made by proponents of web3 through consc
 
 **A lot of energy and attention are going into this area**: There is also a lot of energy and attention being channeled into this area across the spectrum from tech to change-makers. This is energy that could be used elsewhere—it has an [opportunity cost](../../claims/is-opportunity-cost.md). If web3 can’t deliver on its promise this would be a significant waste of energy. Furthermore, given some of the elevated claims, there is a risk that disappointments here would not only tarnish web3 but reduce the energy for other types of innovation or change-making. Whilst there are opportunity costs to any action, they are particularly important in the context of web3 precisely because so much energy and good-will are being channelled here.
 
-**This is a runaway phenomenon presenting special risks and requiring special attention**: Finally, this is a "runaway phenomenon" with [exponential growth](../../concepts/bubble.md) in interest, [use](../../concepts/use-value.md) and investment. To take just one illustrative example, blockchain based assets are the [fastest growing](../../concepts/bubble.md) asset class we have ever seen in human history; The crypto market cap—the value of all the cryptocurrency tokens in circulation—is currently sitting at $2.6 trillion, according to CoinMarketCap data. This huge velocity of expansion means web3 has the potential to significantly impact the organization of society -- for good or ill. It also renders the risks of wasted resources and energy even greater, as our "spend" is increasing so rapidly. Furthermore, runaway phenomena present special risks because things can happen before we notice and have time to react (cf. AI, climate change, nuclear weapons). The need for discourse and understanding, in other words, is not one that can wait.
+**This is a runaway phenomenon presenting special risks and requiring special attention**: Finally, this is a "runaway phenomenon" with [exponential growth](../../concepts/bubble.md) in interest, [use](../../concepts/use-value.md) and investment. To take just one illustrative example, blockchain based assets are the [fastest growing](../../concepts/bubble.md) asset class we have ever seen in human history; The crypto market cap—the value of all the cryptocurrency tokens in circulation—stood at $2.6 trillion in early 2022, according to CoinMarketCap data. This huge velocity of expansion means web3 has the potential to significantly impact the organization of society -- for good or ill. It also renders the risks of wasted resources and energy even greater, as our "spend" is increasing so rapidly. Furthermore, runaway phenomena present special risks because things can happen before we notice and have time to react (cf. AI, climate change, nuclear weapons). The need for discourse and understanding, in other words, is not one that can wait.
 
 ### We need better sensemaking. How do we get there?
 
@@ -65,7 +68,7 @@ Teasing apart the different aspects of an overall claim in this manner helps in 
 
 Third, we provide a high quality “conceptual underlay” with definitions and introductions to key terms and ideas ranging from things like blockchain itself to public goods and the free rider problem. This conceptual underlay serves two purposes.
 
-![](https://raw.githubusercontent.com/life-itself/web3/main/excalidraw/sensemaking-3-layers-2022-03-04.excalidraw.svg)
+![](/excalidraw/sensemaking-3-layers-2022-03-04.excalidraw.svg)
 
 First, it provides a basic introduction for those coming to the topic with simple, neutral summaries of the key ideas and terms. Second, it provides a base “layer” that underpins the evaluative work and the overall sensemaking effort. For example, suppose you want to evaluate the claim that DAOs can help address the climate crisis. To do that you are going to need contextual material about public goods, [free rider problems](../../concepts/free-rider-problem.md)  – as well as information on what a DAO is! In addition, this is an area where meanings of key terms are crucial and often [ill-defined](../../claims/is-well-defined.md) for example what exactly do we mean by “collaboration” or “freedom” (and is our meaning shared)? By providing reference material and common definitions we can ground and inform the debate and avoid “talking past each other”.
 
@@ -75,19 +78,6 @@ Finally, this reference layer is useful beyond claim evaluation. One of the exci
 
 Ultimately, our approach is guided by the _aspirations_ of the web3 movement. We tease out the different strands of the web3 discourse and examine them in their own right. We support the pursuit of these aspirations, showing where web3 efforts need to be improved and presenting alternatives where appropriate. By structuring and presenting our enquiry in this way we can make the large volume of web3 content less overwhelming, and easier to grasp.
 
-## Get Involved
+## Feedback
 
-This is a collective effort and we're keen to involve collaborators and contributors. We already have a range of expert partners and contributors and we'd love to have more! Here are some ways of how you can get involved: 
-
-* Contribute to the library, for example by adding articles and research on web3 and background topics.
-* Write up key concepts and ideas.
-* Proof edit articles and transcribe dialogs.
-* Share the work with others
-
-We'd also love to have feedback through [our forum][]
-
-* Are there particular topics or areas you think we should cover?
-* Do you disagree with any of our assessments? Have we missed or misunderstood something?
-* Do you have feedback on how we structure or present the thinking?
-
-[our forum]: https://github.com/life-itself/web3/discussions
+The project is no longer actively maintained, but we still welcome feedback through [our forum](https://github.com/life-itself/web3/discussions): topics we missed, assessments you disagree with, or how we present the thinking. The site's source is open on [GitHub](https://github.com/life-itself/web3).
