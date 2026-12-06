@@ -34,7 +34,7 @@ While crypto assets are securities contracts, they are a pathological form of a 
 1. Walch, Angela. 2017. ‘Blockchain’s Treacherous Vocabulary: One More Challenge for Regulators’. Journal of Internet Law 21 (2).
 1. Corradi, Fiammetta, and Philipp Höfner. 2018. ‘The Disenchantment of Bitcoin: Unveiling the Myth of a Digital Currency’. International Review of Sociology 28 (1): 193–207. https://doi.org/10.1080/03906701.2018.1430067.
 1. Computerphile. 2018. Why Bitcoin Is Not Cash - Computerphile. https://www.youtube.com/watch?v=p9HH_dFcoLc.
-1. Diehl, Stephen. 2021. ‘The Intellectual Incoherence of Cryptoassets’. 7 November 2021. https://www.stephendiehl.com/blog/crypto-absurd.html.
-1. ———. n.d. ‘The Case Against Crypto’. Accessed 17 February 2022. https://www.stephendiehl.com/blog/against-crypto.html.
+1. Diehl, Stephen. 2021. ‘The Intellectual Incoherence of Cryptoassets’. 7 November 2021. https://web.archive.org/web/20220119013957id_/https://www.stephendiehl.com/blog/crypto-absurd.html.
+1. ———. n.d. ‘The Case Against Crypto’. Accessed 17 February 2022. https://web.archive.org/web/20220116104510id_/https://www.stephendiehl.com/blog/against-crypto.html.
 1. Weisenthal, Joe. n.d. ‘Bitcoin Is a Faith-Based Asset’. Accessed 2 March 2022. https://www.bloomberg.com/news/articles/2021-01-21/bitcoin-is-a-faith-based-asset-joe-weisenthal.
 1. Silverman, Gary. 2021. ‘Crypto Has “No Inherent Worth” But Is Good to Trade, Says Man Group Chief’. Financial Times, 26 July 2021. https://www.ft.com/content/9275baf4-0422-43a1-b8c9-9317882ca874.

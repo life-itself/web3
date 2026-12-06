@@ -80,7 +80,7 @@ From the video description on YouTube.
 
 **Sources**
 
-* Diehl, Stephen. 2021. ‘The Tinkerbell Griftopia’. 19 November 2021. https://www.stephendiehl.com/blog/tinkerbell.html.
+* Diehl, Stephen. 2021. ‘The Tinkerbell Griftopia’. 19 November 2021. https://web.archive.org/web/20220104204519id_/https://www.stephendiehl.com/blog/tinkerbell.html.
 * Frye, Brian L. 2021. ‘After Copyright: Pwning NFTs in a Clout Economy’. SSRN Electronic Journal. https://doi.org/10.2139/ssrn.3971240.
 * Guadamuz, Andres. 2021. ‘The Treachery of Images: Non-Fungible Tokens and Copyright’. SSRN Electronic Journal 16 (12): 1367–85. https://doi.org/10.2139/ssrn.3905452.
 * Kim, Soyeon. 2020. ‘Fractional Ownership, Democratization, and Bubble Formation - The Impact of Blockchain Enabled Asset Tokenization’. 26th Americas Conference on Information Systems, AMCIS 2020, 0–5. https://aisel.aisnet.org/amcis2020/adv_info_systems_research/adv_info_systems_research/19/.
@@ -218,7 +218,7 @@ From the video description on YouTube.
 * Plant, Luke. 2022. ‘The Technological Case against Bitcoin and Blockchain’. Luke Plant’s Home Page. 5 March 2022. https://lukeplant.me.uk/blog/posts/the-technological-case-against-bitcoin-and-blockchain/.
 * Rosenthal, David. n.d. ‘Stanford Lecture on Cryptocurrency’. Accessed 2 March 2022. https://blog.dshr.org/2022/02/ee380-talk.html.
 * Schneier, Bruce. 2019. ‘There’s No Good Reason to Trust Blockchain Technology’. Wired Magazine. https://www.wired.com/story/theres-no-good-reason-to-trust-blockchain-technology/.
-* Diehl, Stephen. 2021. ‘The Non-Innovation of Cryptocurrency’. 7 July 2021. https://www.stephendiehl.com/blog/non-innovation.html.
+* Diehl, Stephen. 2021. ‘The Non-Innovation of Cryptocurrency’. 7 July 2021. https://web.archive.org/web/20220112012136id_/https://www.stephendiehl.com/blog/non-innovation.html.
 * Weaver, Nicholas. 2018a. ‘Risks of Cryptocurrencies’. Communications of the ACM 61 (6): 20–24.
 * ———. 2018b. Blockchains and Cryptocurrencies: Burn It With Fire. Berkeley School of Information. https://www.youtube.com/watch?v=xCHab0dNnj4.
 * ———. 2021. ‘The Web3 Fraud’. USENIX. 16 December 2021. https://www.usenix.org/publications/loginonline/web3-fraud.

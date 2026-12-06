@@ -13,7 +13,7 @@ Crypto assets are thus a form of predatory finance with negative [expected-retur
 1. Shri T Rabi Sankar. n.d. ‘Cryptocurrencies – An Assessment’. Reserve Bank of India. Accessed 2 March 2022. https://rbi.org.in/Scripts/BS_SpeechesView.aspx?Id=1196.
 1. ‘Bitcoin Pyramid Schemes Wreak Havoc on Brazil’s “New Egypt”’. 2022. AP NEWS. 22 January 2022. https://apnews.com/article/cryptocurrency-technology-business-brazil-bitcoin-2dc801e5e3aa477ce7983d84dc8a64bb.
 1. Corbet, Shaen. 2021. Understanding Cryptocurrency Fraud: The Challenges and Headwinds to Regulate Digital Currencies. Vol. 2. Walter de Gruyter GmbH & Co KG.
-1. Diehl, Stephen. 2021. ‘On Unintentional Scams’. 23 July 2021. https://www.stephendiehl.com/blog/crypto-scams.html.
+1. Diehl, Stephen. 2021. ‘On Unintentional Scams’. 23 July 2021. https://web.archive.org/web/20211208005307id_/https://www.stephendiehl.com/blog/crypto-scams.html.
 1. Griffin, John M, and Amin Shams. 2020. ‘Is Bitcoin Really Untethered?’ The Journal of Finance 75 (4): 1913–64.
 1. Roubini, Nouriel. 2019. ‘The Great Crypto Heist’. Project Syndicate 16. https://www.project-syndicate.org/commentary/cryptocurrency-exchanges-are-financial-scams-by-nouriel-roubini-2019-07.
 1. Tozze, Arianna, Josh Kamps, Eray Arda Akartuna, Toby Davies, Florian Hetzel, and Shane D. Johnson. 2021. ‘Cryptocurrencies and Future Crime’. Crime Science 11 (1): 4. https://doi.org/10.1186/s40163-021-00163-8.

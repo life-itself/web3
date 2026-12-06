@@ -20,6 +20,6 @@ See [assets](../concepts/assets.md) comparison chart for comparison of crypto as
 1. Bindseil, Ulrich, Patrick Papsdorf, and Jürgen Schaaf. 2022. ‘The Encrypted Threat: Bitcoin’s Social Cost and Regulatory Responses’. 7 January 2022. https://web.archive.org/web/20220107084533/https://www.suerf.org/docx/f_88b3febc5798a734026c82c1012408f5_38771_suerf.pdf.
 1. Corradi, Fiammetta, and Philipp Höfner. 2018. ‘The Disenchantment of Bitcoin: Unveiling the Myth of a Digital Currency’. International Review of Sociology 28 (1): 193–207. https://doi.org/10.1080/03906701.2018.1430067.
 1. Shri T Rabi Sankar. n.d. ‘Cryptocurrencies – An Assessment’. Reserve Bank of India. Accessed 2 March 2022. https://rbi.org.in/Scripts/BS_SpeechesView.aspx?Id=1196.
-1. Diehl, Stephen. 2021. ‘The Intellectual Incoherence of Cryptoassets’. 7 November 2021. https://www.stephendiehl.com/blog/crypto-absurd.html.
-1. ———. n.d. ‘The Case Against Crypto’. Accessed 17 February 2022. https://www.stephendiehl.com/blog/against-crypto.html.
+1. Diehl, Stephen. 2021. ‘The Intellectual Incoherence of Cryptoassets’. 7 November 2021. https://web.archive.org/web/20220119013957id_/https://www.stephendiehl.com/blog/crypto-absurd.html.
+1. ———. n.d. ‘The Case Against Crypto’. Accessed 17 February 2022. https://web.archive.org/web/20220116104510id_/https://www.stephendiehl.com/blog/against-crypto.html.
 1. Stivers, A. 2019. ‘The Alchemy of a Pyramid: Transmutating Business Opportunity Into a Negative Sum Wealth Transfer’. http://ssrn.com/paper=3497682.

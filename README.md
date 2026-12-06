@@ -12,26 +12,26 @@ Awesome rigorous evaluation of crypto/web3, etc. Contributions are welcome.
 
 * [The problem with NFTs](https://www.youtube.com/watch?v=YQ_xWvX1n9g) - 2022-01-21 - by Dan Olson (Documentary) 📺 [👉 Highly recommended 👈]
   * [Three things Web3 should fix in 2022](https://www.theverge.com/2022/1/28/22906010/web3-nft-internet-history-video-platformer) a response to The Problem with NFTs - 28 Jan 2022
-* Stephen Diehl series - https://www.stephendiehl.com/blog.html
-  * [The Case Against Crypto](https://www.stephendiehl.com/blog/against-crypto.html) - December 31, 2021
-  - [Blockchainism](https://www.stephendiehl.com/blog/blockchainism.html) - December 11, 2021
-  - [Web3 is Bullshit](https://www.stephendiehl.com/blog/web3-bullshit.html) - December 4, 2021
-  - [The Internet's Casino Boats](https://www.stephendiehl.com/blog/casino-boats.html) - December 1, 2021
-  - [The Token Disconnect](https://www.stephendiehl.com/blog/disconnect.html) - November 27, 2021
-  - [The Handwavy Technobabble Nothingburger](https://www.stephendiehl.com/blog/nothing-burger.html) - November 24, 2021
-  - [Ice-Nine for Markets](https://www.stephendiehl.com/blog/ice-nine.html) - November 23, 2021
-  - [The Tinkerbell Griftopia](https://www.stephendiehl.com/blog/tinkerbell.html) - November 19, 2021
-  - [Decentralized Woo Hoo](https://www.stephendiehl.com/blog/decentralized-woo.html) - November 16, 2021
-  - [The Intellectual Incoherence of Cryptoassets](https://www.stephendiehl.com/blog/crypto-absurd.html) - November 7, 2021
-  - [On Unintentional Scams](https://www.stephendiehl.com/blog/crypto-scams.html) - July 23, 2021
-  - [How to Destroy Bitcoin](https://www.stephendiehl.com/blog/destroy-bitcoin.html) - July 13, 2021
-  - [The Non-Innovation of Cryptocurrency](https://www.stephendiehl.com/blog/non-innovation.html) - July 7, 2021
-  - [The Oncoming Ransomware Storm](https://www.stephendiehl.com/blog/ransomware.html) - May 11, 2021
-  - [Et tu, Signal?](https://www.stephendiehl.com/blog/signal.html) - April 7, 2021
-  - [The Political Case for a Blanket Cryptocurrency Ban](https://www.stephendiehl.com/blog/banbitcoin.html) - March 30, 2021
-  - [Bitcoin: The Postmodern Ponzi](https://www.stephendiehl.com/blog/ponzi.html) - February 27, 2021
-  - [The Crypto Chernobyl](https://www.stephendiehl.com/blog/chernobyl.html) - February 10, 2021
-  - [Gamestop, Bitcoin and the Commoditization of Populist Rage](https://www.stephendiehl.com/blog/gamestop.html) - February 3, 2021
+* Stephen Diehl series - https://web.archive.org/web/20220119095851id_/https://www.stephendiehl.com/blog.html
+  * [The Case Against Crypto](https://web.archive.org/web/20220116104510id_/https://www.stephendiehl.com/blog/against-crypto.html) - December 31, 2021
+  - [Blockchainism](https://web.archive.org/web/20220119113324id_/https://www.stephendiehl.com/blog/blockchainism.html) - December 11, 2021
+  - [Web3 is Bullshit](https://web.archive.org/web/20220113191427id_/https://www.stephendiehl.com/blog/web3-bullshit.html) - December 4, 2021
+  - [The Internet's Casino Boats](https://web.archive.org/web/20220119105907id_/https://www.stephendiehl.com/blog/casino-boats.html) - December 1, 2021
+  - [The Token Disconnect](https://web.archive.org/web/20220119111332id_/https://www.stephendiehl.com/blog/disconnect.html) - November 27, 2021
+  - [The Handwavy Technobabble Nothingburger](https://web.archive.org/web/20220123220154id_/https://www.stephendiehl.com/blog/nothing-burger.html) - November 24, 2021
+  - [Ice-Nine for Markets](https://web.archive.org/web/20220131074228id_/https://www.stephendiehl.com/blog/ice-nine.html) - November 23, 2021
+  - [The Tinkerbell Griftopia](https://web.archive.org/web/20220104204519id_/https://www.stephendiehl.com/blog/tinkerbell.html) - November 19, 2021
+  - [Decentralized Woo Hoo](https://web.archive.org/web/20220107141152id_/https://www.stephendiehl.com/blog/decentralized-woo.html) - November 16, 2021
+  - [The Intellectual Incoherence of Cryptoassets](https://web.archive.org/web/20220119013957id_/https://www.stephendiehl.com/blog/crypto-absurd.html) - November 7, 2021
+  - [On Unintentional Scams](https://web.archive.org/web/20211208005307id_/https://www.stephendiehl.com/blog/crypto-scams.html) - July 23, 2021
+  - [How to Destroy Bitcoin](https://web.archive.org/web/20211128035924id_/https://www.stephendiehl.com/blog/destroy-bitcoin.html) - July 13, 2021
+  - [The Non-Innovation of Cryptocurrency](https://web.archive.org/web/20220112012136id_/https://www.stephendiehl.com/blog/non-innovation.html) - July 7, 2021
+  - [The Oncoming Ransomware Storm](https://web.archive.org/web/20220201170948id_/https://www.stephendiehl.com/blog/ransomware.html) - May 11, 2021
+  - [Et tu, Signal?](https://web.archive.org/web/20220111012936id_/https://www.stephendiehl.com/blog/signal.html) - April 7, 2021
+  - [The Political Case for a Blanket Cryptocurrency Ban](https://web.archive.org/web/20211214062533id_/https://www.stephendiehl.com/blog/banbitcoin.html) - March 30, 2021
+  - [Bitcoin: The Postmodern Ponzi](https://web.archive.org/web/20211124184619id_/https://www.stephendiehl.com/blog/ponzi.html) - February 27, 2021
+  - [The Crypto Chernobyl](https://web.archive.org/web/20220115172300id_/https://www.stephendiehl.com/blog/chernobyl.html) - February 10, 2021
+  - [Gamestop, Bitcoin and the Commoditization of Populist Rage](https://web.archive.org/web/20211130052124id_/https://www.stephendiehl.com/blog/gamestop.html) - February 3, 2021
 * [Today on Sick Sad World: How The Cryptobros Have Fallen](https://www.jwz.org/blog/2022/01/today-on-sick-sad-world-how-the-cryptobros-have-fallen/) - 2022-01-04 by Jamie Zawinski (legendary coder, co-founder of Mozilla etc.)
 * [Web3 First Impressions](https://moxie.org/2022/01/07/web3-first-impressions.html) - 2022-01-07 Moxie Marlinspike, co-founder of Signal etc.
 * [Bitcoin, Currencies, and Fragility by Nassim Taleb - 27 Jun 2021](https://arxiv.org/abs/2106.14204) - highly critical paper by author Black Swan etc.

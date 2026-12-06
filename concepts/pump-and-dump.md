@@ -13,5 +13,5 @@ Pump and dump schemes result in a net wealth transfer from the market at large t
 1. Kamps, Josh, and Bennett Kleinberg. 2018. ‘To the Moon: Defining and Detecting Cryptocurrency Pump-and-Dumps’. Crime Science 7 (1): 18.
 1. Li, Tao, Donghwa Shin, and Baolian Wang. 2019. ‘Cryptocurrency Pump-and-Dump Schemes’. Available at SSRN 3267041.
 1. Livni, Ephrat, and Andrew Ross Sorkin. 2021. ‘The Dramatic Crash of a Buzzy Cryptocurrency Raises Eyebrows’. The New York Times, 28 June 2021, sec. Business. https://www.nytimes.com/2021/06/28/business/dealbook/icp-cryptocurrency-crash.html.
-1. Diehl, Stephen. 2021. ‘Et Tu, Signal?’ 7 April 2021. https://www.stephendiehl.com/blog/signal.html.
+1. Diehl, Stephen. 2021. ‘Et Tu, Signal?’ 7 April 2021. https://web.archive.org/web/20220111012936id_/https://www.stephendiehl.com/blog/signal.html.
 1. Xu, Jiahua, and Benjamin Livshits. 2019. ‘The Anatomy of a Cryptocurrency Pump-and-Dump Scheme’. In 28th USENIX Security Symposium, 1609–25.

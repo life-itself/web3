@@ -14,5 +14,5 @@
 1. Levine, Matt. 2022. ‘Web3 Takes Trust Too’. 10 January 2022. https://www.bloomberg.com/opinion/articles/2022-01-10/web3-takes-trust-too.
 1. Soatok. 2021. ‘Against Web3 and Faux-Decentralization’. Dhole Moments. 19 October 2021. https://soatok.blog/2021/10/19/against-web3-and-faux-decentralization/.
 1. Zitron, Ed. 2022. ‘Solutions That Create Problems’. Substack newsletter. Ed Zitron’s Where’s Your Ed At (blog). 23 February 2022. https://ez.substack.com/p/solutions-that-create-problems.
-1. Diehl, Stephen. 2021. ‘Web3 Is Bullshit’. 4 December 2021. https://www.stephendiehl.com/blog/web3-bullshit.html.
+1. Diehl, Stephen. 2021. ‘Web3 Is Bullshit’. 4 December 2021. https://web.archive.org/web/20220113191427id_/https://www.stephendiehl.com/blog/web3-bullshit.html.
 1. White, Molly. 2022. ‘It’s Not Still the Early Days’. Molly White. 14 January 2022. https://blog.mollywhite.net/its-not-still-the-early-days/.

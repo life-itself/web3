@@ -8,8 +8,8 @@ While crypto assets don't pose an *existential* threat to the state per se, they
 
 ## References
 1. Bindseil, Ulrich, Patrick Papsdorf, and Jü rgen Schaaf. 2022. ‘The Encrypted Threat: Bitcoin’s Social Cost and Regulatory Responses’.
-1. Diehl, Stephen. 2021a. ‘The Political Case for a Blanket Cryptocurrency Ban’. 30 March 2021. https://www.stephendiehl.com/blog/banbitcoin.html.
-1. ———. 2021b. ‘How to Destroy Bitcoin’. 13 July 2021. https://www.stephendiehl.com/blog/destroy-bitcoin.html.
+1. Diehl, Stephen. 2021a. ‘The Political Case for a Blanket Cryptocurrency Ban’. 30 March 2021. https://web.archive.org/web/20211214062533id_/https://www.stephendiehl.com/blog/banbitcoin.html.
+1. ———. 2021b. ‘How to Destroy Bitcoin’. 13 July 2021. https://web.archive.org/web/20211128035924id_/https://www.stephendiehl.com/blog/destroy-bitcoin.html.
 1. ‘Guidance on Cryptoassets’. 2019. Financial Conduct Authority. https://www.fca.org.uk/publication/consultation/cp19-03.pdf#page=11.
 1. Hacker, Philipp, and Chris Thomale. 2018. ‘Crypto-Securities Regulation: ICOs, Token Sales and Cryptocurrencies under EU Financial Law’. European Company and Financial Law Review 15 (4): 645–96.
 1. Huang, Sherena Sheng. 2021. ‘Crypto Assets Regulation in the UK: An Assessment of the Regulatory Effectiveness and Consistency’. Journal of Financial Regulation and Compliance.

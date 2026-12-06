@@ -16,9 +16,9 @@ Since bitcoin is [deflationary](../concepts/deflationary.md) it encourages hordi
 1. Taleb, Nassim Nicholas. 2021. ‘Bitcoin, Currencies, and Fragility’. ArXiv:2106.14204 [Physics, q-Fin], July. http://arxiv.org/abs/2106.14204.
 1. Corradi, Fiammetta, and Philipp Höfner. 2018. ‘The Disenchantment of Bitcoin: Unveiling the Myth of a Digital Currency’. International Review of Sociology 28 (1): 193–207. https://doi.org/10.1080/03906701.2018.1430067.
 1. Bratspies, Rebecca M. 2018. ‘Cryptocurrency and the Myth of the Trustless Transaction’. Mich. Telecomm. & Tech. L. Rev 1. https://doi.org/10.2139/ssrn.3141605.
-1. Diehl, Stephen. 2021a. ‘The Non-Innovation of Cryptocurrency’. 7 July 2021. https://www.stephendiehl.com/blog/non-innovation.html.
-1. ———. 2021b. ‘The Intellectual Incoherence of Cryptoassets’. 7 November 2021. https://www.stephendiehl.com/blog/crypto-absurd.html.
-1. ———. n.d. ‘The Case Against Crypto’. Accessed 17 February 2022. https://www.stephendiehl.com/blog/against-crypto.html.
+1. Diehl, Stephen. 2021a. ‘The Non-Innovation of Cryptocurrency’. 7 July 2021. https://web.archive.org/web/20220112012136id_/https://www.stephendiehl.com/blog/non-innovation.html.
+1. ———. 2021b. ‘The Intellectual Incoherence of Cryptoassets’. 7 November 2021. https://web.archive.org/web/20220119013957id_/https://www.stephendiehl.com/blog/crypto-absurd.html.
+1. ———. n.d. ‘The Case Against Crypto’. Accessed 17 February 2022. https://web.archive.org/web/20220116104510id_/https://www.stephendiehl.com/blog/against-crypto.html.
 1. Eich, Stefan. 2018. ‘The Currency of Politics’. The Political Theory of Money from Aristotle to Keynes.
 1. Gerard, David. 2017. Attack of the 50 Foot Blockchain: Bitcoin, Blockchain, Ethereum & Smart Contracts. David Gerard.
 1. Kolchinski, Alex. 2022. ‘Crypto Is an Unproductive Bubble’. Alex Kolchinski (blog). 18 March 2022. https://alexkolchinski.com/2022/03/18/crypto-is-an-unproductive-bubble/.

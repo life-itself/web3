@@ -1,7 +1,7 @@
 # Is web3 well-defined?
 **Web3 does not have any universally agreed upon definition.**
 
-Web3 has been [criticised](https://www.stephendiehl.com/blog/web3-bullshit.html) as being an intentionally ambiguous buzzword.
+Web3 has been [criticised](https://web.archive.org/web/20220113191427id_/https://www.stephendiehl.com/blog/web3-bullshit.html) as being an intentionally ambiguous buzzword.
 
 Web3 has also been accused of becoming an intellectual nexus for many internet "thought leaders" to pontificate about grand visions of technical and financial reconfiguration largely detached from any concrete plans or implementations of these ideas. This may give rise to a [bubble](bubble.md) in the sale of [security](../concepts/security.md) tokens detached from any progress on building real companies or technologies and may even disincentivize productivity in favour of pure [speculation](../concepts/speculation.md) on [ficticious commodites](../concepts/ficticious-commodity.md).
 
