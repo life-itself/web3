@@ -10,6 +10,7 @@ promote: false
 - The homepage is now a short landing page: our verdicts, then the concepts, dialogues, library and our approach, each with a picture and a way in.
 - The site uses the same look as [Reason Commons](https://reasoncommons.com): light paper, Literata headings and IBM Plex text, in place of the old dark theme.
 - On phones the map becomes a linked text outline, so the claims stay readable.
+- A share button under the map copies the link or the map image, or shares it to LinkedIn, Bluesky, X, Facebook, WhatsApp or email.
 
 ## Before
 
