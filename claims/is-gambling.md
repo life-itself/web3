@@ -18,7 +18,7 @@ Crypto assets are not gambling if one participates in a [cartel](../concepts/car
 1. Xu, Jiahua, and Benjamin Livshits. 2019. ‘The Anatomy of a Cryptocurrency Pump-and-Dump Scheme’. In 28th USENIX Security Symposium, 1609–25.
 1. Corbet, Shaen. 2021. Understanding Cryptocurrency Fraud: The Challenges and Headwinds to Regulate Digital Currencies. Vol. 2. Walter de Gruyter GmbH & Co KG.
 1. Roubini, Nouriel. 2019. ‘The Great Crypto Heist’. Project Syndicate 16. https://www.project-syndicate.org/commentary/cryptocurrency-exchanges-are-financial-scams-by-nouriel-roubini-2019-07.
-1. Diehl, Stephen. n.d. ‘The Case Against Crypto’. Accessed 17 February 2022. https://www.stephendiehl.com/blog/against-crypto.html.
+1. Diehl, Stephen. n.d. ‘The Case Against Crypto’. Accessed 17 February 2022. https://web.archive.org/web/20220116104510id_/https://www.stephendiehl.com/blog/against-crypto.html.
 1. Krugman, Paul. 2013. ‘Bitcoin Is Evil’. Paul Krugman Blog (blog). 28 December 2013. https://krugman.blogs.nytimes.com/2013/12/28/bitcoin-is-evil/.
 1. ———. 2018a. ‘Bitcoin Is Basically a Ponzi Scheme’. The Seattle Times 30.
 1. ———. 2018b. ‘Transaction Costs and Tethers: Why I’m a Crypto Skeptic’. The New York Times 21.

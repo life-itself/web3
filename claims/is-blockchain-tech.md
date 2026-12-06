@@ -14,9 +14,9 @@ The technical purpose of blockchains is to create [censorship resistent](../conc
 1. Manski, Sarah, and Michel Bauwens. 2020. ‘Reimagining New Socio-Technical Economics Through the Application of Distributed Ledger Technologies’. Frontiers in Blockchain 2 (January): 1–17. https://doi.org/10.3389/fbloc.2019.00029.
 1. Pardo-Guerra, Juan Pablo. 2019. Automating Finance. https://doi.org/10.1017/9781108677585.
 1. Rauchs, Michel, Apolline Blandin, Keith Bear, and Stephen B McKeon. 2019. ‘2nd Global Enterprise Blockchain Benchmarking Study’. http://ssrn.com/paper=3461765.
-1. Diehl, Stephen. 2021. ‘Blockchainism’. 11 December 2021. https://www.stephendiehl.com/blog/blockchainism.html.
-1. Diehl, Stephen. 2021a. ‘The Non-Innovation of Cryptocurrency’. 7 July 2021. https://www.stephendiehl.com/blog/non-innovation.html.
-———. 2021b. ‘The Handwavy Technobabble Nothingburger’. 24 November 2021. https://www.stephendiehl.com/blog/nothing-burger.html.
+1. Diehl, Stephen. 2021. ‘Blockchainism’. 11 December 2021. https://web.archive.org/web/20220119113324id_/https://www.stephendiehl.com/blog/blockchainism.html.
+1. Diehl, Stephen. 2021a. ‘The Non-Innovation of Cryptocurrency’. 7 July 2021. https://web.archive.org/web/20220112012136id_/https://www.stephendiehl.com/blog/non-innovation.html.
+———. 2021b. ‘The Handwavy Technobabble Nothingburger’. 24 November 2021. https://web.archive.org/web/20220123220154id_/https://www.stephendiehl.com/blog/nothing-burger.html.
 1. Plant, Luke. 2022. ‘The Technological Case against Bitcoin and Blockchain’. Luke Plant’s Home Page. 5 March 2022. https://lukeplant.me.uk/blog/posts/the-technological-case-against-bitcoin-and-blockchain/.
 1. Weaver, Nicholas. 2018. Blockchains and Cryptocurrencies: Burn It With Fire. Berkeley School of Information. https://www.youtube.com/watch?v=xCHab0dNnj4.
 1. White, Molly. 2022a. ‘Blockchain-Based Systems Are Not What They Say They Are’. Molly White (blog). 9 January 2022. https://blog.mollywhite.net/blockchains-are-not-what-they-say/.

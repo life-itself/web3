@@ -23,7 +23,7 @@ In information technology it refers to a type of network topology in which a sys
 1. Allen, Hilary J. 2022. ‘DeFi: Shadow Banking 2.0?’ William & Mary Law Review, Forthcoming.
 1. Tante. 2021. ‘The Third Web’. Nodes in a Social Network (blog). 17 December 2021. https://tante.cc/2021/12/17/the-third-web/.
 1. Weaver, Nicholas. 2021. ‘The Web3 Fraud’. USENIX. 16 December 2021. https://www.usenix.org/publications/loginonline/web3-fraud.
-1. Diehl, Stephen. 2021. ‘Web3 Is Bullshit’. 4 December 2021. https://www.stephendiehl.com/blog/web3-bullshit.html.
+1. Diehl, Stephen. 2021. ‘Web3 Is Bullshit’. 4 December 2021. https://web.archive.org/web/20220113191427id_/https://www.stephendiehl.com/blog/web3-bullshit.html.
 1. Levine, Matt. 2022. ‘Web3 Takes Trust Too’. 10 January 2022. https://www.bloomberg.com/opinion/articles/2022-01-10/web3-takes-trust-too.
 1. Aramonte, Sirio, Wenqian Huang, and Andreas Schrimpf. 2021. ‘DeFi Risks and the Decentralisation Illusion’, 16.
 1. Arnosti, Nick, and S Matthew Weinberg. 2022. ‘Bitcoin: A Natural Oligopoly’. Management Science.

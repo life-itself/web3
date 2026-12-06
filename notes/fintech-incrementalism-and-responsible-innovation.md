@@ -269,8 +269,8 @@ This is the position that is possibly the most compelling and defensible positio
 1. Cembalest, Michael. 2022. ‘The Maltese Falcoin: On Cryptocurrencies and Blockchains’. https://privatebank.jpmorgan.com/content/dam/jpm-wm-aem/global/pb/en/insights/eye-on-the-market/the-maltese-falcoin.pdf.
 1. Coeckelbergh, Mark. 2015. Money Machines: Electronic Financial Technologies, Distancing and Responsibility in Global Finance. Routledge. https://doi.org/10.1177/0094306116671949n.
 1. Daian, Philip, Steven Goldfeder, Tyler Kell, Yunqi Li, Xueyuan Zhao, Iddo Bentov, Lorenz Breidenbach, and Ari Juels. 2019. ‘Flash Boys 2.0: Frontrunning, Transaction Reordering, and Consensus Instability in Decentralized Exchanges’. ArXiv Preprint ArXiv:1904.05234.
-1. Diehl, Stephen. 2021a. ‘The Handwavy Technobabble Nothingburger’. 24 November 2021. https://www.stephendiehl.com/blog/nothing-burger.html.
-1. ———. 2021b. ‘Blockchainism’. 11 December 2021. https://www.stephendiehl.com/blog/blockchainism.html.
+1. Diehl, Stephen. 2021a. ‘The Handwavy Technobabble Nothingburger’. 24 November 2021. https://web.archive.org/web/20220123220154id_/https://www.stephendiehl.com/blog/nothing-burger.html.
+1. ———. 2021b. ‘Blockchainism’. 11 December 2021. https://web.archive.org/web/20220119113324id_/https://www.stephendiehl.com/blog/blockchainism.html.
 1. Gronow, Jukka. 2020. Deciphering Markets and Money. https://library.oapen.org/handle/20.500.12657/22394.
 1. Hockett, Robert C. 2019. ‘Money’s Past Is Fintech’s Future: Wildcat Crypto, the Digital Dollar, and Citizen Central Banking’.
 1. Kiff, John, Jihad Alwazir, Sonja Davidovic, Aquiles Farias, Ashraf Khan, Tanai Khiaonarong, Majid Malaika, et al. 2020. ‘A Survey of Research on Retail Central Bank Digital Currency’. http://ssrn.com/paper=3639760.

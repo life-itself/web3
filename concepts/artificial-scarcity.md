@@ -23,7 +23,7 @@ There is an infinite number of non-physical artificially scare assets that can b
 1. Anonymous. n.d. ‘Why NFTs Are Bad: The Long Version’. Accessed 21 March 2022. https://antsstyle.medium.com/why-nfts-are-bad-the-long-version-2c16dae145e2.
 1. Bodó, Balázs, Alexandra Giannopoulou, João Quintais, and Péter Mezei. 2022. ‘The Rise of NFTs: These Aren’t the Droids You’re Looking For’. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4000423.
 1. Çağlayan Aksoy, Pınar, and Zehra Özkan Üner. 2021. ‘NFTs and Copyright: Challenges and Opportunities’. Journal of Intellectual Property Law & Practice 16 (10): 1115–26. https://doi.org/10.1093/jiplp/jpab104.
-1. Diehl, Stephen. 2021. ‘The Tinkerbell Griftopia’. 19 November 2021. https://www.stephendiehl.com/blog/tinkerbell.html.
+1. Diehl, Stephen. 2021. ‘The Tinkerbell Griftopia’. 19 November 2021. https://web.archive.org/web/20220104204519id_/https://www.stephendiehl.com/blog/tinkerbell.html.
 1. Fairfield, Joshua. 2021. ‘Tokenized: The Law of Non-Fungible Tokens and Unique Digital Property’. Indiana Law Journal, 1–99. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3821102.
 1. Gibson, Johanna. 2021. ‘The Thousand-and-Second Tale of NFTS, as Foretold by Edgar Allan Poe’. Queen Mary Journal of Intellectual Property 11 (3): 249–69. https://doi.org/10.4337/qmjip.2021.03.00.
 1. Guadamuz, Andres. 2021. ‘The Treachery of Images: Non-Fungible Tokens and Copyright’. SSRN Electronic Journal 16 (12): 1367–85. https://doi.org/10.2139/ssrn.3905452.

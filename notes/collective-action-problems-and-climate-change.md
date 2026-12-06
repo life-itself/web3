@@ -204,7 +204,7 @@ The underlying aspirations of KlimaDAO are laudable and the thought process behi
 1. Brilliantova, Vlada, and Thomas Wolfgang Thurner. 2019. ‘Blockchain and the Future of Energy’. Technology in Society 57: 38–45. https://doi.org/10.1016/j.techsoc.2018.11.001.
 1. Buth, M C (Annemarie), A J (Anna) Wieczorek, and G P J (Geert) Verbong. 2019. ‘The Promise of Peer-to-Peer Trading? The Potential Impact of Blockchain on the Actor Configuration in the Dutch Electricity System’. Energy Research & Social Science 53: 194–205. https://doi.org/10.1016/j.erss.2019.02.021.
 1. Campbell-Verduyn, Malcolm. 2021. ‘Conjuring a Cooler World? Blockchains, Imaginaries and the Legitimacy of Climate Governance’. Global Cooperation Research Papers 28. https://doi.org/doi:10.14282/2198-0411-GCRP-28.
-1. Diehl, Stephen. 2021. ‘The Crypto Chernobyl’. 10 February 2021. https://www.stephendiehl.com/blog/chernobyl.html.
+1. Diehl, Stephen. 2021. ‘The Crypto Chernobyl’. 10 February 2021. https://web.archive.org/web/20220115172300id_/https://www.stephendiehl.com/blog/chernobyl.html.
 1. Dindar, B., and Ö. Gül. 2021. ‘The Detection of Illicit Cryptocurrency Mining Farms with Innovative Approaches for the Prevention of Electricity Theft’. Energy & Environment, no. April: 0958305X211045066. https://doi.org/10.1177/0958305x211045066.
 1. Dorfleitner, Gregor, Franziska Muck, and Isabel Scheckenbach. 2021. ‘Blockchain Applications for Climate Protection: A Global Empirical Investigation’. Renewable and Sustainable Energy Reviews 149 (June): 111378. https://doi.org/10.1016/j.rser.2021.111378.
 1. Gallersdörfer, Ulrich, Lena Klaaßen, and Christian Stoll. 2021. ‘Accounting for Carbon Emissions Caused by Cryptocurrency and Token Systems’. https://arxiv.org/abs/2111.06477.

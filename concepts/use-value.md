@@ -18,4 +18,4 @@ See the [asset comparison table](assets.md) for a larger enumeration of asset cl
 1. Silverman, Gary. 2021. ‘Crypto Has “No Inherent Worth” But Is Good to Trade, Says Man Group Chief’. Financial Times, 26 July 2021. https://www.ft.com/content/9275baf4-0422-43a1-b8c9-9317882ca874.
 1. Weisenthal, Joe. n.d. ‘Bitcoin Is a Faith-Based Asset’. Accessed 2 March 2022. https://www.bloomberg.com/news/articles/2021-01-21/bitcoin-is-a-faith-based-asset-joe-weisenthal.
 1. Glongloff, Mark. n.d. ‘Bitcoin, GameStop Are More Cults Than Investments’. Bloomberg. Accessed 2 March 2022. https://www.bloomberg.com/opinion/articles/2021-03-02/bitcoin-btc-gamestop-gme-are-more-cults-than-investments.
-1. Diehl, Stephen. 2021. ‘The Intellectual Incoherence of Cryptoassets’. 7 November 2021. https://www.stephendiehl.com/blog/crypto-absurd.html.
+1. Diehl, Stephen. 2021. ‘The Intellectual Incoherence of Cryptoassets’. 7 November 2021. https://web.archive.org/web/20220119013957id_/https://www.stephendiehl.com/blog/crypto-absurd.html.

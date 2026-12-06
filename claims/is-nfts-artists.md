@@ -18,7 +18,7 @@ On the whole, NFTs create more harm than good like most [is-negative-sum](is-neg
 1. Bodó, Balázs, Alexandra Giannopoulou, João Quintais, and Péter Mezei. 2022. ‘The Rise of NFTs: These Aren’t the Droids You’re Looking For’. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4000423.
 1. Çağlayan Aksoy, Pınar, and Zehra Özkan Üner. 2021. ‘NFTs and Copyright: Challenges and Opportunities’. Journal of Intellectual Property Law & Practice 16 (10): 1115–26. https://doi.org/10.1093/jiplp/jpab104.
 1. Casale-Brunet, S., P. Ribeca, P. Doyle, and M. Mattavelli. 2021. ‘Networks of Ethereum Non-Fungible Tokens: A Graph-Based Analysis of the ERC-721 Ecosystem’. ArXiv Preprint ArXiv:2110.12545. http://arxiv.org/abs/2110.12545.
-1. Diehl, Stephen. 2021. ‘The Tinkerbell Griftopia’. 19 November 2021. https://www.stephendiehl.com/blog/tinkerbell.html.
+1. Diehl, Stephen. 2021. ‘The Tinkerbell Griftopia’. 19 November 2021. https://web.archive.org/web/20220104204519id_/https://www.stephendiehl.com/blog/tinkerbell.html.
 1. Dowling, Michael. 2021. ‘Fertile LAND: Pricing Non-Fungible Tokens’. Finance Research Letters, 102096. https://doi.org/10.1016/j.frl.2021.102096.
 1. Fairfield, Joshua. 2021. ‘Tokenized: The Law of Non-Fungible Tokens and Unique Digital Property’. Indiana Law Journal, 1–99. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3821102.
 1. Frye, Brian L. 2021. ‘After Copyright: Pwning NFTs in a Clout Economy’. SSRN Electronic Journal. https://doi.org/10.2139/ssrn.3971240.

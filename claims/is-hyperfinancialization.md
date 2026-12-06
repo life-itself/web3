@@ -15,8 +15,8 @@ Projects like NFTs and the their increasing enclosure of culture have indicated 
 1. Cohney, Shaanan, David Hoffman, Jeremy Sklaroff, and David Wishnick. 2019. ‘Coin-Operated Capitalism’. Columbia Law Review 119 (3): 591–676.
 1. Breidbach, Christoph F., and Silviana Tana. 2021. ‘Betting on Bitcoin: How Social Collectives Shape Cryptocurrency Markets’. Journal of Business Research 122: 311–20. https://doi.org/10.1016/j.jbusres.2020.09.017.
 1. Bruun, Maja Hojer, Astrid Oberborbeck Andersen, and Adrienne Mannov. 2020. ‘Infrastructures of Trust and Distrust: The Politics and Ethics of Emerging Cryptographic Technologies’. Anthropology Today 36 (2): 13–17. https://doi.org/10.1111/1467-8322.12562.
-1. Diehl, Stephen. 2021a. ‘Gamestop, Bitcoin and the Commoditization of Populist Rage’. 3 February 2021. https://www.stephendiehl.com/blog/gamestop.html.
-1. *———. n.d. ‘The Case Against Crypto’. Accessed 17 February 2022. https://www.stephendiehl.com/blog/against-crypto.html.
+1. Diehl, Stephen. 2021a. ‘Gamestop, Bitcoin and the Commoditization of Populist Rage’. 3 February 2021. https://web.archive.org/web/20211130052124id_/https://www.stephendiehl.com/blog/gamestop.html.
+1. *———. n.d. ‘The Case Against Crypto’. Accessed 17 February 2022. https://web.archive.org/web/20220116104510id_/https://www.stephendiehl.com/blog/against-crypto.html.
 1. Lee, Seung Cheol. 2020. ‘Magical Capitalism, Gambler Subjects: South Korea’s Bitcoin Investment Frenzy’. Cultural Studies 0 (0): 1–24. https://doi.org/10.1080/09502386.2020.1788620.
 1. Starita, G D. 2018. ‘On Bitcoin Usage, Techno-Optimism and Participation-An Anthropological Perspective on Rovereto s Bitcoin Valley Users’. Master’s Thesis. https://dspace.library.uu.nl/handle/1874/374186.
 1. Stephenson, Will. n.d. ‘Cryptonomicon’. Harpers Review. Accessed 2 March 2022. https://harpers.org/archive/2022/03/cryptonomicon-bitcoin-maximalists-miami/.
@@ -27,7 +27,7 @@ Projects like NFTs and the their increasing enclosure of culture have indicated 
 1. Xu, Yizhou. 2021. ‘Digitizing Death: Commodification of Joss Paper on Chinese Online Cemetery’. Journal of Cultural Economy 0 (0): 1–17. https://doi.org/10.1080/17530350.2021.1952099.
 1. Aharon, David Y., and Ender Demir. 2021. ‘NFTs and Asset Class Spillovers: Lessons from the Period around the COVID-19 Pandemic’. Finance Research Letters, 102515. https://doi.org/10.1016/j.frl.2021.102515.
 1. Bodó, Balázs, Alexandra Giannopoulou, João Quintais, and Péter Mezei. 2022. ‘The Rise of NFTs: These Aren’t the Droids You’re Looking For’. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4000423.
-1. Diehl, Stephen. 2021. ‘The Tinkerbell Griftopia’. 19 November 2021. https://www.stephendiehl.com/blog/tinkerbell.html.
+1. Diehl, Stephen. 2021. ‘The Tinkerbell Griftopia’. 19 November 2021. https://web.archive.org/web/20220104204519id_/https://www.stephendiehl.com/blog/tinkerbell.html.
 1. Dowling, Michael. 2021. ‘Fertile LAND: Pricing Non-Fungible Tokens’. Finance Research Letters, 102096. https://doi.org/10.1016/j.frl.2021.102096.
 1. Fairfield, Joshua. 2021. ‘Tokenized: The Law of Non-Fungible Tokens and Unique Digital Property’. Indiana Law Journal, 1–99. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3821102.
 1. Frye, Brian L. 2021. ‘After Copyright: Pwning NFTs in a Clout Economy’. SSRN Electronic Journal. https://doi.org/10.2139/ssrn.3971240.

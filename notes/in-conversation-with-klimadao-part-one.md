@@ -131,7 +131,7 @@ Buth, M.C. (Annemarie), Wieczorek, A.J. (Anna) and Verbong, G.P.J. (Geert) (2019
 
 Campbell-Verduyn, M. (2021) ‘Conjuring a Cooler World? Blockchains, Imaginaries and the Legitimacy of Climate Governance’, _Global Cooperation Research Papers_, 28. Available at: [https://doi.org/doi:10.14282/2198-0411-GCRP-28](https://doi.org/doi:10.14282/2198-0411-GCRP-28).
 
-Diehl, S. (2021) ‘The Crypto Chernobyl’, 10 February. Available at: [https://www.stephendiehl.com/blog/chernobyl.html](https://www.stephendiehl.com/blog/chernobyl.html) (Accessed: 25 February 2022).
+Diehl, S. (2021) ‘The Crypto Chernobyl’, 10 February. Available at: [https://web.archive.org/web/20220115172300id_/https://www.stephendiehl.com/blog/chernobyl.html](https://web.archive.org/web/20220115172300id_/https://www.stephendiehl.com/blog/chernobyl.html) (Accessed: 25 February 2022).
 
 Dindar, B. and Gül, Ö. (2021) ‘The detection of illicit cryptocurrency mining farms with innovative approaches for the prevention of electricity theft’, _Energy & Environment_, (April), p. 0958305X211045066. Available at: [https://doi.org/10.1177/0958305x211045066](https://doi.org/10.1177/0958305x211045066).
 
