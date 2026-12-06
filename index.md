@@ -58,6 +58,19 @@ showToc: false
 <div>   ├─ <a href="/claims/is-predatory">More inequality</a></div>
 <div>   └─ <a href="/claims/is-opportunity-cost">A huge misallocation of resources</a></div>
 </div>
+<div class="mks-map-foot">
+<p class="mks-map-logos"><a href="https://lifeitself.org/" aria-label="Life Itself"><img src="/img/brand/life-itself-logotype.png" alt="Life Itself" width="91" height="36" /></a><a href="https://seedsofrenaissance.org/" aria-label="Seeds of Renaissance"><img src="/img/brand/seeds-of-renaissance-logo.png" alt="Seeds of Renaissance" width="182" height="32" /></a></p>
+<details class="mks-share">
+<summary aria-label="Share or download this map" title="Share or download this map"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="5.5" r="2.4"/><circle cx="18" cy="18.5" r="2.4"/><path d="M8.2 10.9 15.8 6.6M8.2 13.1l7.6 4.3"/></svg><span>Share</span></summary>
+<div class="mks-share-menu">
+<a href="/img/tree/claims-map.png" download="crypto-web3-claims-map.png" data-umami-event="map-download">Download the map <i>PNG</i></a>
+<a href="https://bsky.app/intent/compose?text=What%20is%20claimed%20for%20crypto%20and%20web3%3F%20A%20map%20of%20the%20big%20claims%2C%20and%20the%20case%20against%2C%20each%20linked%20to%20the%20evidence.%20https%3A//web3.lifeitself.org/" target="_blank" rel="noopener" data-umami-event="map-share-bluesky">Bluesky</a>
+<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fweb3.lifeitself.org%2F" target="_blank" rel="noopener" data-umami-event="map-share-linkedin">LinkedIn</a>
+<a href="https://twitter.com/intent/tweet?text=What%20is%20claimed%20for%20crypto%20and%20web3%3F%20A%20map%20of%20the%20big%20claims%2C%20and%20the%20case%20against%2C%20each%20linked%20to%20the%20evidence.&amp;url=https%3A%2F%2Fweb3.lifeitself.org%2F" target="_blank" rel="noopener" data-umami-event="map-share-x">X</a>
+<a href="mailto:?subject=A%20map%20of%20the%20claims%20made%20for%20crypto%20and%20web3&amp;body=What%20is%20claimed%20for%20crypto%20and%20web3%3F%20A%20map%20of%20the%20big%20claims%2C%20and%20the%20case%20against%2C%20each%20linked%20to%20the%20evidence.%0A%0Ahttps%3A//web3.lifeitself.org/" data-umami-event="map-share-email">Email</a>
+</div>
+</details>
+</div>
 </div>
 </div>
 </section>
