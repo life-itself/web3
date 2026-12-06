@@ -176,10 +176,10 @@ svg a.tr-link:hover text, svg a.tr-link:hover tspan { fill: var(--color-accent);
 .mks-share > summary::marker { content: ""; }
 .mks-share > summary:hover, .mks-share[open] > summary { color: var(--color-accent); border-color: var(--color-accent); }
 .mks-share > summary:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
-.mks-share-menu { position: absolute; right: 0; bottom: calc(100% + 8px); z-index: 20; min-width: 220px; padding: 6px 0; background: #fff; border: 1px solid var(--mks-rule); box-shadow: 8px 8px 0 var(--mks-paper-2); }
+.mks-share-menu { position: absolute; right: 0; bottom: calc(100% + 8px); z-index: 20; width: max-content; min-width: 220px; padding: 6px 0; background: #fff; border: 1px solid var(--mks-rule); box-shadow: 8px 8px 0 var(--mks-paper-2); }
 .mks-share[open] .mks-share-menu { animation: mks-pop .16s ease-out; }
 @keyframes mks-pop { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
-.mks .mks-share-menu a { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 9px 16px; font-family: var(--font-body); font-size: 15px; color: var(--color-foreground); text-decoration: none; }
+.mks .mks-share-menu a { display: flex; justify-content: space-between; align-items: baseline; gap: 28px; padding: 9px 16px; white-space: nowrap; font-family: var(--font-body); font-size: 15px; color: var(--color-foreground); text-decoration: none; }
 .mks .mks-share-menu a:first-child { border-bottom: 1px solid var(--mks-rule); margin-bottom: 4px; padding-bottom: 11px; }
 .mks .mks-share-menu a:hover { background: var(--mks-paper-2); color: var(--color-accent); }
 .mks-share-menu i { font-style: normal; font-family: var(--mks-mono); font-size: 11px; color: var(--mks-muted); }
