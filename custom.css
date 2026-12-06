@@ -173,20 +173,21 @@ svg a.tr-link:hover text, svg a.tr-link:hover tspan { fill: var(--color-accent);
 .mks-map-logo:first-child { min-width: 81px; }
 .mks-map-logo + .mks-map-logo { min-width: 182px; }
 .mks-map-logo img { display: block; width: 100%; height: auto; }
-.mks-share { position: relative; margin-left: 18px; }
-.mks-share > summary { list-style: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 8px; color: #8a8a83; cursor: pointer; user-select: none; transition: color .15s, background-color .15s; }
+.mks-share { position: relative; margin-left: 14px; }
+.mks-share > summary { list-style: none; display: grid; place-items: center; width: 26px; height: 24px; border-radius: 4px; color: #868787; cursor: pointer; user-select: none; transition: color .15s, background-color .15s; }
 .mks-share > summary::-webkit-details-marker { display: none; }
 .mks-share > summary::marker { content: ""; }
-.mks-share > summary:hover, .mks-share[open] > summary { color: var(--color-foreground); background: rgb(28 28 26 / .06); }
+.mks-share > summary:hover, .mks-share[open] > summary { color: var(--color-foreground); background: rgb(28 28 26 / .05); }
 .mks-share > summary:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
-.mks-share-menu { position: absolute; left: 0; bottom: calc(100% + 10px); z-index: 30; width: max-content; min-width: 250px; padding: 8px 0; background: #fff; border: 1px solid rgb(28 28 26 / .1); border-radius: 12px; box-shadow: 0 1px 2px rgb(0 0 0 / .04), 0 10px 30px rgb(28 28 26 / .12); }
+/* Sized after Substack's share menu: 200px wide, 36px rows, 16px icons, 13px medium text */
+.mks-share-menu { position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 30; width: max-content; min-width: 200px; padding: 4px 0; background: #fff; border: 1px solid #e6e6e6; border-radius: 8px; box-shadow: 0 4px 6px -1px rgb(0 0 0 / .1), 0 2px 4px -1px rgb(0 0 0 / .06); }
 .mks-share[open] .mks-share-menu { animation: mks-pop .16s ease-out; }
 @keyframes mks-pop { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
-.mks .mks-share-menu a, .mks .mks-share-menu button { display: flex; align-items: center; gap: 16px; width: 100%; padding: 10px 22px 10px 20px; border: 0; background: none; font: 400 15.5px/1.3 var(--font-body); color: #3a3a36; text-align: left; text-decoration: none; white-space: nowrap; cursor: pointer; }
+.mks .mks-share-menu a, .mks .mks-share-menu button { display: flex; align-items: center; gap: 16px; width: 100%; height: 36px; padding: 0 20px 0 15px; border: 0; background: none; font: 500 13px/1.2 var(--font-body); color: #363737; text-align: left; text-decoration: none; white-space: nowrap; cursor: pointer; }
 .mks .mks-share-menu a:hover, .mks .mks-share-menu button:hover { background: var(--mks-paper-2); color: var(--color-foreground); }
-.mks-share-menu svg { flex: none; width: 20px; color: var(--color-foreground); }
+.mks-share-menu svg { flex: none; width: 16px; height: 16px; color: #363737; }
 .mks .mks-share-menu button.is-done, .mks .mks-share-menu button.is-done svg { color: var(--color-accent); }
-.mks .mks-share-menu hr { margin: 8px 0; border: 0; border-top: 1px solid rgb(28 28 26 / .1); }
+.mks .mks-share-menu hr { margin: 4px 0; border: 0; border-top: 1px solid rgb(28 28 26 / .1); }
 /* Copy and download need the share script (js/mks-share.js, via config head); the phone's share sheet only where it can take files */
 .mks .mks-share-menu .mks-js-only, .mks .mks-share-menu .mks-js-native { display: none; }
 html[data-mks-js] .mks .mks-share-menu .mks-js-only { display: flex; }

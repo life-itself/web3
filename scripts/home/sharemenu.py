@@ -12,13 +12,14 @@ G = dict(vbw=G_RAW['vbw'], vbh=G_RAW['vbh'],
          wsor=round(LOGO_H * 640 / 113 / _avail * 100, 3),
          gap=round(30 / _avail * 100, 3))
 
-def stroke(d, w=18):
-    return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{d}</svg>'
+def stroke(d, w=16, sw=1.8):
+    return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round">{d}</svg>'
 
 def fill(d):
     return f'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="{d}"/></svg>'
 
-ICON_SHARE = '<path d="M8.5 9.5H7a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7.5a2 2 0 0 0-2-2h-1.5"/><path d="M12 3.5v11"/><path d="M8.75 6.75 12 3.5l3.25 3.25"/>'
+# Lucide 'share' (ISC), the icon Substack uses
+ICON_SHARE = '<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/>'
 ICON_LINK = '<path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/>'
 ICON_IMAGE = '<rect x="3.5" y="4.5" width="17" height="15" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m4.5 18 4.5-4.5 4 4 2.5-2.5 4 4"/>'
 ICON_DOWN = '<path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 19.5h14"/>'
@@ -44,7 +45,7 @@ def sharemenu_html(url, img, name, title, text):
     rows.append(f'<a href="mailto:?subject={quote(title)}&amp;body={quote(text + chr(10) + chr(10) + url)}" data-umami-event="map-share-email">{stroke(ICON_MAIL)}<span>Email</span></a>')
     body = '\n'.join(rows)
     return (f'<details class="mks-share" data-url="{url}" data-img="{img}" data-name="{name}" data-title="{title}" data-text="{text}">\n'
-            f'<summary aria-label="Share this map" title="Share this map">{stroke(ICON_SHARE, 22)}</summary>\n'
+            f'<summary aria-label="Share this map" title="Share this map">{stroke(ICON_SHARE, 15, 2)}</summary>\n'
             f'<div class="mks-share-menu">\n{body}\n</div>\n</details>')
 
 sharemenu = sharemenu_html('https://web3.lifeitself.org/', '/img/tree/claims-map.png', 'crypto-web3-claims-map.png',
