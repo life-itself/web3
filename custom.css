@@ -169,6 +169,9 @@ svg a.tr-link:hover text, svg a.tr-link:hover tspan { fill: var(--color-accent);
    baseline of the tree's last line; then a bare share icon that opens a menu. Positions come from build_home2.py. */
 .mks-map-foot { position: absolute; right: 0; display: flex; align-items: center; }
 .mks-map-logo { display: block; flex: none; line-height: 0; }
+/* Never below the Seeds logo's 32px minimum: the logos keep their left edge and baseline, they just stop shrinking */
+.mks-map-logo:first-child { min-width: 81px; }
+.mks-map-logo + .mks-map-logo { min-width: 182px; }
 .mks-map-logo img { display: block; width: 100%; height: auto; }
 .mks-share { position: relative; margin-left: 18px; }
 .mks-share > summary { list-style: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 8px; color: #8a8a83; cursor: pointer; user-select: none; transition: color .15s, background-color .15s; }
