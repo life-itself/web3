@@ -63,7 +63,7 @@ showToc: false
 <details class="mks-share">
 <summary aria-label="Share or download this map" title="Share or download this map"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="5.5" r="2.4"/><circle cx="18" cy="18.5" r="2.4"/><path d="M8.2 10.9 15.8 6.6M8.2 13.1l7.6 4.3"/></svg><span>Share</span></summary>
 <div class="mks-share-menu">
-<a href="/img/tree/claims-map.png" download="crypto-web3-claims-map.png" data-umami-event="map-download">Download the map <i>PNG</i></a>
+<a href="/img/tree/claims-map.png" target="_blank" rel="noopener" data-umami-event="map-download">The map as an image <i>PNG ↗</i></a>
 <a href="https://bsky.app/intent/compose?text=What%20is%20claimed%20for%20crypto%20and%20web3%3F%20A%20map%20of%20the%20big%20claims%2C%20and%20the%20case%20against%2C%20each%20linked%20to%20the%20evidence.%20https%3A//web3.lifeitself.org/" target="_blank" rel="noopener" data-umami-event="map-share-bluesky">Bluesky</a>
 <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fweb3.lifeitself.org%2F" target="_blank" rel="noopener" data-umami-event="map-share-linkedin">LinkedIn</a>
 <a href="https://twitter.com/intent/tweet?text=What%20is%20claimed%20for%20crypto%20and%20web3%3F%20A%20map%20of%20the%20big%20claims%2C%20and%20the%20case%20against%2C%20each%20linked%20to%20the%20evidence.&amp;url=https%3A%2F%2Fweb3.lifeitself.org%2F" target="_blank" rel="noopener" data-umami-event="map-share-x">X</a>
