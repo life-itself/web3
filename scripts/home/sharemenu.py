@@ -12,18 +12,22 @@ G = dict(vbw=G_RAW['vbw'], vbh=G_RAW['vbh'],
          wsor=round(LOGO_H * 640 / 113 / _avail * 100, 3),
          gap=round(30 / _avail * 100, 3))
 
-def stroke(d, w=16, sw=1.8):
-    return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round">{d}</svg>'
+# Copied from Substack's share menu (measured 2026-12-06): Lucide line icons (ISC) at 16px, stroke 2, each in a 24px box;
+# brand marks at 16px; the trigger is Lucide 'share' at 14px.
+def stroke(d, w=16):
+    return f'<svg viewBox="0 0 24 24" width="{w}" height="{w}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{d}</svg>'
 
 def fill(d):
     return f'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="{d}"/></svg>'
 
-# Lucide 'share' (ISC), the icon Substack uses
-ICON_SHARE = '<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/>'
-ICON_LINK = '<path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/>'
-ICON_IMAGE = '<rect x="3.5" y="4.5" width="17" height="15" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m4.5 18 4.5-4.5 4 4 2.5-2.5 4 4"/>'
-ICON_DOWN = '<path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 19.5h14"/>'
-ICON_MAIL = '<rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/>'
+def ico(svg):
+    return f'<i class="mks-ico">{svg}</i>'
+
+ICON_SHARE = '<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" x2="12" y1="2" y2="15"/>'
+ICON_LINK = '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>'
+ICON_IMAGE = '<rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>'
+ICON_DOWN = '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/>'
+ICON_MAIL = '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>'
 
 def sharemenu_html(url, img, name, title, text):
     u = quote(url, safe='')
@@ -35,17 +39,17 @@ def sharemenu_html(url, img, name, title, text):
         ('WhatsApp', 'https://wa.me/?text=' + quote(text + ' ' + url), fill(PATHS['whatsapp'])),
     ]
     rows = [
-        f'<button type="button" class="mks-js-native" data-act="native">{stroke(ICON_SHARE)}<span>Share…</span></button>',
-        f'<button type="button" class="mks-js-only" data-act="copy-link">{stroke(ICON_LINK)}<span>Copy link</span></button>',
-        f'<button type="button" class="mks-js-only" data-act="copy-image">{stroke(ICON_IMAGE)}<span>Copy image</span></button>',
-        f'<button type="button" class="mks-js-only" data-act="download">{stroke(ICON_DOWN)}<span>Download image</span></button>',
+        f'<button type="button" class="mks-js-native" data-act="native">{ico(stroke(ICON_SHARE))}<span>Share…</span></button>',
+        f'<button type="button" class="mks-js-only" data-act="copy-link">{ico(stroke(ICON_LINK))}<span>Copy link</span></button>',
+        f'<button type="button" class="mks-js-only" data-act="copy-image">{ico(stroke(ICON_IMAGE))}<span>Copy image</span></button>',
+        f'<button type="button" class="mks-js-only" data-act="download">{ico(stroke(ICON_DOWN))}<span>Download image</span></button>',
         '<hr class="mks-js-only" />',
     ]
-    rows += [f'<a href="{h}" target="_blank" rel="noopener" data-umami-event="map-share-{n.lower()}">{ic}<span>Share to {n}</span></a>' for n, h, ic in links]
-    rows.append(f'<a href="mailto:?subject={quote(title)}&amp;body={quote(text + chr(10) + chr(10) + url)}" data-umami-event="map-share-email">{stroke(ICON_MAIL)}<span>Email</span></a>')
+    rows += [f'<a href="{h}" target="_blank" rel="noopener" data-umami-event="map-share-{n.lower()}">{ico(ic)}<span>Share to {n}</span></a>' for n, h, ic in links]
+    rows.append(f'<a href="mailto:?subject={quote(title)}&amp;body={quote(text + chr(10) + chr(10) + url)}" data-umami-event="map-share-email">{ico(stroke(ICON_MAIL))}<span>Email</span></a>')
     body = '\n'.join(rows)
     return (f'<details class="mks-share" data-url="{url}" data-img="{img}" data-name="{name}" data-title="{title}" data-text="{text}">\n'
-            f'<summary aria-label="Share this map" title="Share this map">{stroke(ICON_SHARE, 15, 2)}</summary>\n'
+            f'<summary aria-label="Share this map" title="Share this map">{stroke(ICON_SHARE, 14)}</summary>\n'
             f'<div class="mks-share-menu">\n{body}\n</div>\n</details>')
 
 sharemenu = sharemenu_html('https://web3.lifeitself.org/', '/img/tree/claims-map.png', 'crypto-web3-claims-map.png',
