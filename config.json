@@ -14,6 +14,7 @@
   "showToc": true,
   "showEditLink": true,
   "enableSearch": true,
+  "head": "<script defer src=\"/js/mks-share.js\"></script>",
   "nav": {
     "title": "Making Sense of Crypto & Web3",
     "links": [
